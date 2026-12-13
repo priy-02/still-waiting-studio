@@ -1,0 +1,1985 @@
+source_id,ticket,team,event_time,kind
+625,1141,Account access,2026-11-01 09:00:00,agent reply
+768,1172,Technical support,2026-10-31 10:01:00,customer message
+510,1117,Account access,2026-11-15 17:01:00,customer message
+534,1122,Account access,2026-10-30 16:00:00,closed
+591,1134,Account access,2026-10-08 15:00:00,opened
+1500,1328,Technical support,2026-11-16 17:00:00,opened
+1631,1355,Technical support,2026-11-21 20:00:00,closed
+1876,1413,Technical support,2026-10-27 14:00:00,opened
+1436,1313,Account access,2026-11-20 07:00:00,agent reply
+959,1214,Technical support,2026-11-06 09:00:00,opened
+481,1110,Billing,2026-11-25 01:00:00,agent reply
+727,1162,Billing,2026-11-09 14:00:00,opened
+1077,1240,Billing,2026-10-08 14:00:00,closed
+915,1202,Technical support,2026-11-01 01:00:00,agent reply
+573,1130,Billing,2026-10-11 20:00:00,agent reply
+693,1155,Account access,2026-10-12 17:00:00,agent reply
+372,1083,Billing,2026-10-27 12:00:00,closed
+1561,1341,Billing,2026-10-24 04:01:00,customer message
+723,1161,Account access,2026-11-19 14:00:00,opened
+1230,1272,Technical support,2026-11-23 10:00:00,opened
+1712,1375,Technical support,2026-10-19 08:00:00,opened
+223,1052,Technical support,2026-11-17 03:00:00,agent reply
+390,1088,Billing,2026-11-28 15:01:00,customer message
+1413,1309,Account access,2026-11-20 11:00:00,closed
+1239,1273,Billing,2026-11-25 15:01:00,customer message
+85,1019,Billing,2026-11-25 21:00:00,closed
+186,1044,Account access,2026-10-29 15:00:00,opened
+708,1158,Account access,2026-10-16 01:01:00,customer message
+855,1189,Account access,2026-10-10 13:00:00,opened
+1391,1305,Account access,2026-10-27 08:01:00,customer message
+118,1027,Technical support,2026-10-20 12:00:00,agent reply
+1895,1416,Account access,2026-11-11 18:00:00,closed
+1744,1383,Account access,2026-10-10 09:01:00,customer message
+1145,1254,Technical support,2026-11-10 17:01:00,customer message
+298,1068,Billing,2026-11-29 05:00:00,closed
+1535,1335,Account access,2026-10-29 07:00:00,closed
+1202,1266,Technical support,2026-10-24 14:00:00,opened
+1844,1406,Technical support,2026-10-07 14:00:00,opened
+1210,1268,Billing,2026-11-26 16:00:00,opened
+716,1159,Technical support,2026-10-26 23:01:00,customer message
+808,1178,Technical support,2026-11-13 08:01:00,customer message
+908,1200,Account access,2026-10-15 22:00:00,closed
+697,1156,Account access,2026-11-03 15:00:00,agent reply
+1396,1306,Technical support,2026-10-22 11:00:00,agent reply
+1615,1352,Technical support,2026-11-08 06:00:00,closed
+906,1200,Account access,2026-10-13 15:01:00,customer message
+9,1002,Billing,2026-11-25 00:00:00,reopened
+1639,1357,Billing,2026-10-21 10:00:00,closed
+1434,1313,Account access,2026-11-19 11:00:00,opened
+1268,1278,Billing,2026-11-11 15:00:00,reopened
+835,1184,Account access,2026-11-10 12:00:00,opened
+1700,1372,Account access,2026-11-19 09:00:00,opened
+1907,1417,Account access,2026-10-22 00:00:00,closed
+1174,1261,Technical support,2026-10-10 10:00:00,opened
+304,1069,Billing,2026-10-20 23:00:00,closed
+854,1188,Account access,2026-10-26 03:00:00,closed
+1433,1312,Account access,2026-11-08 13:00:00,closed
+1867,1410,Technical support,2026-11-11 17:00:00,closed
+894,1197,Account access,2026-11-14 10:01:00,customer message
+8,1002,Billing,2026-11-24 17:00:00,closed
+466,1106,Technical support,2026-10-10 01:00:00,closed
+1245,1274,Account access,2026-11-13 15:01:00,customer message
+413,1094,Billing,2026-11-19 19:00:00,agent reply
+48,1011,Account access,2026-11-27 10:01:00,customer message
+1041,1232,Account access,2026-11-19 02:00:00,closed
+696,1156,Account access,2026-11-03 08:01:00,customer message
+57,1013,Billing,2026-11-23 21:00:00,agent reply
+971,1217,Technical support,2026-11-05 15:00:00,opened
+1208,1267,Account access,2026-10-11 05:00:00,agent reply
+1567,1342,Technical support,2026-11-29 12:00:00,closed
+1215,1269,Account access,2026-10-06 12:01:00,customer message
+409,1093,Technical support,2026-10-25 14:00:00,agent reply
+502,1115,Account access,2026-11-26 09:01:00,customer message
+519,1120,Technical support,2026-11-10 14:00:00,opened
+647,1145,Technical support,2026-11-21 12:00:00,opened
+712,1159,Technical support,2026-10-24 08:01:00,customer message
+567,1129,Account access,2026-11-04 17:00:00,opened
+1871,1411,Technical support,2026-11-17 21:00:00,closed
+159,1037,Billing,2026-10-17 09:01:00,customer message
+1457,1318,Billing,2026-10-18 05:00:00,closed
+443,1101,Billing,2026-11-08 14:00:00,opened
+1432,1312,Account access,2026-11-07 20:00:00,agent reply
+7,1002,Billing,2026-11-23 03:00:00,agent reply
+966,1215,Billing,2026-11-15 08:00:00,closed
+120,1028,Technical support,2026-10-09 10:00:00,opened
+1124,1250,Technical support,2026-11-07 11:00:00,opened
+1514,1330,Account access,2026-11-10 18:00:00,agent reply
+916,1202,Technical support,2026-11-02 17:00:00,closed
+674,1151,Billing,2026-10-25 00:00:00,closed
+504,1115,Account access,2026-11-27 23:00:00,closed
+1588,1346,Billing,2026-10-13 14:00:00,opened
+428,1097,Account access,2026-10-24 14:01:00,customer message
+1474,1322,Account access,2026-11-02 16:00:00,opened
+848,1187,Account access,2026-11-13 10:01:00,customer message
+1355,1296,Billing,2026-10-13 15:00:00,opened
+1850,1407,Billing,2026-10-09 19:00:00,agent reply
+127,1029,Billing,2026-11-11 20:00:00,closed
+596,1135,Technical support,2026-10-09 08:01:00,customer message
+441,1100,Technical support,2026-10-31 01:00:00,agent reply
+230,1054,Technical support,2026-10-09 11:01:00,customer message
+329,1076,Technical support,2026-11-08 11:00:00,opened
+1092,1243,Technical support,2026-11-09 13:00:00,opened
+1078,1240,Billing,2026-10-10 08:00:00,reopened
+314,1073,Billing,2026-10-21 09:01:00,customer message
+1643,1357,Billing,2026-10-25 01:00:00,closed
+1494,1327,Technical support,2026-11-14 02:00:00,agent reply
+879,1194,Technical support,2026-10-22 00:00:00,agent reply
+491,1112,Billing,2026-11-14 19:00:00,agent reply
+248,1057,Account access,2026-11-10 07:00:00,closed
+346,1078,Account access,2026-11-04 21:01:00,customer message
+1499,1327,Technical support,2026-11-17 22:00:00,closed
+794,1176,Billing,2026-11-02 16:00:00,closed
+38,1008,Billing,2026-10-29 16:01:00,customer message
+1904,1417,Account access,2026-10-21 04:00:00,reopened
+1896,1416,Account access,2026-11-13 05:00:00,reopened
+1787,1394,Technical support,2026-10-17 21:00:00,agent reply
+143,1032,Billing,2026-10-28 02:00:00,closed
+1569,1343,Account access,2026-10-13 13:01:00,customer message
+149,1034,Account access,2026-11-29 09:01:00,customer message
+168,1039,Billing,2026-10-26 18:00:00,agent reply
+641,1144,Billing,2026-11-15 17:00:00,agent reply
+318,1074,Account access,2026-11-24 14:01:00,customer message
+1812,1399,Billing,2026-11-12 21:00:00,closed
+1423,1311,Technical support,2026-10-25 12:01:00,customer message
+1793,1396,Technical support,2026-10-10 15:00:00,opened
+1815,1400,Billing,2026-11-09 01:00:00,agent reply
+101,1023,Technical support,2026-11-20 12:01:00,customer message
+1163,1257,Billing,2026-10-08 04:00:00,closed
+1899,1416,Account access,2026-11-14 14:00:00,closed
+1553,1340,Account access,2026-10-24 08:01:00,customer message
+858,1189,Account access,2026-10-11 15:00:00,closed
+1589,1346,Billing,2026-10-13 14:01:00,customer message
+371,1083,Billing,2026-10-26 21:00:00,agent reply
+546,1124,Account access,2026-11-22 10:00:00,closed
+559,1127,Account access,2026-10-24 11:00:00,opened
+914,1202,Technical support,2026-10-31 09:01:00,customer message
+439,1100,Technical support,2026-10-30 10:00:00,opened
+640,1144,Billing,2026-11-15 12:01:00,customer message
+261,1060,Billing,2026-11-28 09:00:00,opened
+1030,1230,Account access,2026-10-19 16:00:00,opened
+1678,1366,Account access,2026-11-09 02:00:00,agent reply
+40,1008,Billing,2026-10-31 19:00:00,closed
+1251,1275,Account access,2026-11-27 19:00:00,closed
+1238,1273,Billing,2026-11-25 15:00:00,opened
+1772,1390,Account access,2026-11-12 14:01:00,customer message
+246,1057,Account access,2026-11-09 09:01:00,customer message
+888,1196,Technical support,2026-10-12 05:00:00,closed
+1033,1230,Account access,2026-10-22 04:00:00,closed
+1664,1363,Account access,2026-10-20 16:00:00,opened
+651,1146,Technical support,2026-10-24 14:00:00,opened
+295,1068,Billing,2026-11-25 12:00:00,opened
+1875,1412,Technical support,2026-11-11 12:00:00,closed
+338,1077,Technical support,2026-10-25 09:01:00,customer message
+1086,1241,Billing,2026-11-29 17:00:00,reopened
+1228,1271,Technical support,2026-11-06 18:00:00,agent reply
+520,1120,Technical support,2026-11-10 14:01:00,customer message
+770,1172,Technical support,2026-11-01 20:00:00,closed
+583,1132,Technical support,2026-10-23 10:00:00,opened
+321,1074,Account access,2026-11-27 23:00:00,reopened
+972,1217,Technical support,2026-11-05 15:01:00,customer message
+864,1191,Billing,2026-11-27 12:01:00,customer message
+690,1154,Account access,2026-11-21 01:00:00,closed
+1781,1393,Technical support,2026-10-09 09:00:00,opened
+1701,1372,Account access,2026-11-19 09:01:00,customer message
+1214,1269,Account access,2026-10-06 12:00:00,opened
+1084,1241,Billing,2026-11-26 01:00:00,agent reply
+1612,1352,Technical support,2026-11-06 15:00:00,opened
+395,1090,Technical support,2026-10-15 15:00:00,opened
+1526,1333,Account access,2026-10-16 06:00:00,agent reply
+59,1013,Billing,2026-11-26 06:00:00,reopened
+552,1125,Billing,2026-11-24 18:01:00,customer message
+1459,1319,Account access,2026-11-10 15:01:00,customer message
+1065,1237,Account access,2026-10-24 21:00:00,closed
+702,1157,Account access,2026-11-23 07:00:00,closed
+1519,1331,Account access,2026-11-09 20:00:00,closed
+1706,1373,Account access,2026-10-16 07:00:00,agent reply
+294,1067,Billing,2026-10-08 22:00:00,closed
+1199,1265,Technical support,2026-10-23 18:01:00,customer message
+258,1059,Technical support,2026-10-18 12:01:00,customer message
+1513,1330,Account access,2026-11-10 17:01:00,customer message
+1855,1408,Billing,2026-11-21 18:00:00,closed
+135,1031,Account access,2026-11-17 13:00:00,closed
+465,1106,Technical support,2026-10-09 09:00:00,agent reply
+1691,1369,Technical support,2026-11-10 00:00:00,closed
+952,1212,Account access,2026-10-16 08:01:00,customer message
+1581,1344,Billing,2026-11-13 22:01:00,customer message
+1395,1306,Technical support,2026-10-22 08:01:00,customer message
+672,1151,Billing,2026-10-22 17:01:00,customer message
+414,1094,Billing,2026-11-20 22:00:00,closed
+43,1010,Billing,2026-10-10 09:00:00,opened
+79,1018,Account access,2026-10-30 11:01:00,customer message
+1197,1265,Technical support,2026-10-22 20:00:00,closed
+1525,1333,Account access,2026-10-15 14:01:00,customer message
+218,1051,Billing,2026-10-21 13:01:00,customer message
+1333,1291,Technical support,2026-10-09 16:01:00,customer message
+226,1053,Billing,2026-10-09 15:01:00,customer message
+706,1158,Account access,2026-10-14 15:00:00,closed
+1633,1356,Technical support,2026-11-07 17:01:00,customer message
+1636,1357,Billing,2026-10-20 17:00:00,opened
+1224,1270,Account access,2026-11-26 04:00:00,agent reply
+402,1091,Technical support,2026-11-29 13:00:00,closed
+1916,1420,Account access,2026-10-26 08:00:00,opened
+1673,1365,Technical support,2026-11-09 12:01:00,customer message
+352,1079,Technical support,2026-11-19 19:00:00,closed
+1447,1316,Technical support,2026-10-09 16:01:00,customer message
+667,1150,Billing,2026-11-10 10:00:00,opened
+1035,1231,Billing,2026-11-09 17:01:00,customer message
+705,1158,Account access,2026-10-14 07:00:00,agent reply
+194,1046,Technical support,2026-10-08 16:00:00,opened
+83,1019,Billing,2026-11-22 09:01:00,customer message
+1578,1344,Billing,2026-11-10 07:00:00,agent reply
+1808,1398,Billing,2026-11-22 23:00:00,closed
+1743,1383,Account access,2026-10-10 09:00:00,opened
+875,1193,Technical support,2026-10-23 15:00:00,agent reply
+1004,1225,Account access,2026-10-10 09:01:00,customer message
+1709,1374,Account access,2026-10-23 12:01:00,customer message
+695,1156,Account access,2026-11-03 08:00:00,opened
+418,1094,Billing,2026-11-28 10:00:00,closed
+945,1210,Account access,2026-11-08 14:00:00,agent reply
+222,1052,Technical support,2026-11-16 12:01:00,customer message
+1422,1311,Technical support,2026-10-25 12:00:00,opened
+1519,1331,Account access,2026-11-09 20:00:00,closed
+427,1097,Account access,2026-10-24 14:00:00,opened
+373,1084,Billing,2026-10-14 08:00:00,opened
+1407,1309,Account access,2026-11-15 13:01:00,customer message
+1689,1369,Technical support,2026-11-09 12:01:00,customer message
+1410,1309,Account access,2026-11-18 14:00:00,reopened
+250,1057,Account access,2026-11-11 00:01:00,customer message
+1031,1230,Account access,2026-10-19 16:01:00,customer message
+202,1047,Technical support,2026-10-13 15:00:00,reopened
+1367,1299,Technical support,2026-10-08 13:00:00,opened
+41,1009,Account access,2026-11-29 17:00:00,opened
+1138,1252,Billing,2026-11-12 15:00:00,agent reply
+148,1034,Account access,2026-11-29 09:00:00,opened
+535,1123,Technical support,2026-10-20 14:00:00,opened
+306,1070,Billing,2026-11-29 11:01:00,customer message
+1283,1280,Account access,2026-10-25 05:00:00,closed
+1725,1378,Account access,2026-10-12 03:00:00,agent reply
+1823,1402,Account access,2026-10-30 03:00:00,agent reply
+1627,1355,Technical support,2026-11-18 00:00:00,closed
+664,1149,Technical support,2026-11-27 17:01:00,customer message
+958,1213,Technical support,2026-10-14 06:00:00,closed
+163,1038,Technical support,2026-11-03 08:01:00,customer message
+790,1175,Technical support,2026-10-24 11:00:00,closed
+284,1065,Billing,2026-11-16 13:01:00,customer message
+717,1159,Technical support,2026-10-28 05:00:00,agent reply
+1371,1300,Account access,2026-11-01 15:00:00,opened
+903,1199,Account access,2026-10-24 13:00:00,agent reply
+643,1144,Billing,2026-11-17 17:00:00,reopened
+1796,1396,Technical support,2026-10-11 23:00:00,closed
+386,1087,Billing,2026-10-19 16:01:00,customer message
+297,1068,Billing,2026-11-27 08:00:00,agent reply
+1589,1346,Billing,2026-10-13 14:01:00,customer message
+1877,1413,Technical support,2026-10-27 14:01:00,customer message
+1520,1332,Account access,2026-11-17 12:00:00,opened
+235,1054,Technical support,2026-10-13 02:00:00,agent reply
+1630,1355,Technical support,2026-11-21 04:00:00,agent reply
+980,1219,Technical support,2026-11-09 13:01:00,customer message
+956,1213,Technical support,2026-10-12 09:01:00,customer message
+71,1016,Account access,2026-11-15 10:01:00,customer message
+78,1018,Account access,2026-10-30 11:00:00,opened
+1171,1260,Billing,2026-10-14 15:01:00,customer message
+650,1145,Technical support,2026-11-22 11:00:00,closed
+957,1213,Technical support,2026-10-13 01:00:00,agent reply
+1329,1290,Account access,2026-11-10 10:01:00,customer message
+1021,1228,Technical support,2026-10-12 09:00:00,closed
+257,1059,Technical support,2026-10-18 12:00:00,opened
+1761,1387,Account access,2026-11-03 23:00:00,agent reply
+1820,1401,Billing,2026-10-18 03:00:00,closed
+37,1008,Billing,2026-10-29 16:00:00,opened
+28,1006,Account access,2026-10-19 13:00:00,closed
+1356,1296,Billing,2026-10-13 15:01:00,customer message
+1592,1347,Billing,2026-10-28 11:00:00,opened
+431,1098,Technical support,2026-11-25 11:00:00,opened
+1537,1336,Billing,2026-10-25 15:01:00,customer message
+1601,1349,Technical support,2026-11-04 15:01:00,customer message
+525,1121,Billing,2026-10-25 22:00:00,agent reply
+482,1110,Billing,2026-11-26 15:00:00,closed
+216,1050,Billing,2026-11-15 22:00:00,closed
+603,1137,Technical support,2026-11-12 17:00:00,opened
+1508,1329,Technical support,2026-10-07 17:00:00,opened
+699,1157,Account access,2026-11-22 15:00:00,opened
+1580,1344,Billing,2026-11-13 22:00:00,reopened
+459,1105,Billing,2026-11-04 16:00:00,opened
+730,1162,Billing,2026-11-11 12:00:00,closed
+1284,1281,Account access,2026-10-20 09:00:00,opened
+1242,1273,Billing,2026-11-29 09:00:00,reopened
+66,1015,Technical support,2026-11-10 13:00:00,opened
+1807,1398,Billing,2026-11-22 22:00:00,agent reply
+1327,1289,Technical support,2026-10-25 09:00:00,closed
+1486,1325,Billing,2026-11-23 07:00:00,agent reply
+1528,1334,Billing,2026-11-12 13:00:00,opened
+1346,1294,Billing,2026-11-15 04:00:00,agent reply
+1261,1277,Billing,2026-10-19 08:01:00,customer message
+1291,1281,Account access,2026-10-23 18:00:00,closed
+426,1096,Technical support,2026-10-07 07:00:00,closed
+1724,1378,Account access,2026-10-11 12:01:00,customer message
+1144,1254,Technical support,2026-11-10 17:00:00,opened
+274,1063,Billing,2026-11-10 20:00:00,closed
+376,1084,Billing,2026-10-15 23:00:00,closed
+1540,1337,Billing,2026-10-14 08:00:00,opened
+1300,1284,Billing,2026-10-10 12:00:00,opened
+1498,1327,Technical support,2026-11-17 06:00:00,agent reply
+781,1174,Account access,2026-10-30 09:00:00,agent reply
+955,1213,Technical support,2026-10-12 09:00:00,opened
+199,1047,Technical support,2026-10-08 15:01:00,customer message
+968,1216,Billing,2026-10-06 15:01:00,customer message
+1722,1377,Account access,2026-11-29 09:00:00,agent reply
+1186,1264,Technical support,2026-11-24 13:00:00,opened
+545,1124,Account access,2026-11-21 18:00:00,agent reply
+1523,1332,Account access,2026-11-18 08:00:00,closed
+1037,1231,Billing,2026-11-10 04:00:00,closed
+72,1016,Account access,2026-11-15 19:00:00,agent reply
+792,1176,Billing,2026-11-02 12:01:00,customer message
+1893,1416,Account access,2026-11-09 14:01:00,customer message
+1909,1418,Account access,2026-10-22 17:01:00,customer message
+416,1094,Billing,2026-11-23 13:01:00,customer message
+399,1091,Technical support,2026-11-27 12:00:00,opened
+436,1099,Billing,2026-11-05 14:01:00,customer message
+1123,1249,Account access,2026-10-20 22:00:00,closed
+1234,1272,Technical support,2026-11-26 10:00:00,reopened
+532,1122,Account access,2026-10-29 18:01:00,customer message
+1690,1369,Technical support,2026-11-09 17:00:00,agent reply
+841,1185,Technical support,2026-10-06 04:00:00,agent reply
+648,1145,Technical support,2026-11-21 12:01:00,customer message
+1908,1418,Account access,2026-10-22 17:00:00,opened
+1845,1406,Technical support,2026-10-07 14:01:00,customer message
+1826,1403,Billing,2026-10-27 10:01:00,customer message
+788,1175,Technical support,2026-10-23 12:01:00,customer message
+602,1136,Billing,2026-10-26 03:00:00,closed
+1311,1286,Account access,2026-10-21 03:00:00,closed
+684,1154,Account access,2026-11-16 16:01:00,customer message
+1538,1336,Billing,2026-10-25 19:00:00,agent reply
+1337,1292,Account access,2026-10-29 08:01:00,customer message
+362,1082,Technical support,2026-10-18 15:01:00,customer message
+899,1198,Account access,2026-11-15 14:00:00,agent reply
+435,1099,Billing,2026-11-05 14:00:00,opened
+262,1060,Billing,2026-11-28 09:01:00,customer message
+1662,1362,Technical support,2026-11-24 08:00:00,agent reply
+53,1012,Technical support,2026-10-23 05:00:00,agent reply
+1854,1408,Billing,2026-11-20 16:00:00,agent reply
+995,1223,Account access,2026-10-11 14:00:00,opened
+320,1074,Account access,2026-11-26 19:00:00,closed
+1687,1368,Account access,2026-11-23 05:00:00,closed
+839,1185,Technical support,2026-10-05 08:00:00,opened
+1373,1300,Account access,2026-11-02 04:00:00,agent reply
+963,1215,Billing,2026-11-13 16:00:00,opened
+462,1105,Billing,2026-11-05 17:00:00,closed
+1517,1331,Account access,2026-11-08 12:01:00,customer message
+1115,1248,Account access,2026-10-22 16:00:00,closed
+761,1170,Technical support,2026-10-14 04:00:00,agent reply
+1469,1321,Account access,2026-11-08 14:00:00,closed
+585,1132,Technical support,2026-10-24 02:00:00,agent reply
+810,1178,Technical support,2026-11-15 16:00:00,closed
+157,1036,Technical support,2026-11-12 06:00:00,closed
+747,1167,Billing,2026-10-25 11:00:00,opened
+1522,1332,Account access,2026-11-18 03:00:00,agent reply
+1863,1409,Technical support,2026-10-15 19:00:00,closed
+1790,1395,Account access,2026-11-07 09:01:00,customer message
+1076,1240,Billing,2026-10-08 10:00:00,agent reply
+521,1120,Technical support,2026-11-11 01:00:00,agent reply
+1439,1314,Billing,2026-11-05 09:01:00,customer message
+1830,1404,Billing,2026-11-20 08:01:00,customer message
+834,1183,Account access,2026-10-30 18:00:00,closed
+5,1002,Billing,2026-11-21 16:00:00,opened
+350,1079,Technical support,2026-11-17 10:01:00,customer message
+1791,1395,Account access,2026-11-07 16:00:00,agent reply
+666,1149,Technical support,2026-11-29 14:00:00,closed
+1227,1271,Technical support,2026-11-06 16:01:00,customer message
+1089,1242,Billing,2026-10-16 14:01:00,customer message
+1658,1361,Account access,2026-10-17 03:00:00,agent reply
+106,1024,Technical support,2026-10-12 05:00:00,agent reply
+631,1142,Account access,2026-11-18 09:00:00,opened
+999,1224,Technical support,2026-10-14 15:00:00,opened
+536,1123,Technical support,2026-10-20 14:01:00,customer message
+1572,1343,Account access,2026-10-15 12:00:00,reopened
+1411,1309,Account access,2026-11-18 14:01:00,customer message
+1383,1303,Billing,2026-11-26 16:00:00,opened
+1531,1334,Billing,2026-11-14 23:00:00,closed
+1655,1360,Technical support,2026-10-27 09:00:00,closed
+1382,1302,Technical support,2026-10-11 21:00:00,closed
+1659,1361,Account access,2026-10-18 14:00:00,closed
+732,1163,Billing,2026-10-13 12:01:00,customer message
+1516,1331,Account access,2026-11-08 12:00:00,opened
+633,1142,Account access,2026-11-18 17:00:00,agent reply
+1549,1339,Billing,2026-10-17 15:01:00,customer message
+133,1031,Account access,2026-11-15 15:01:00,customer message
+589,1133,Account access,2026-11-11 07:00:00,agent reply
+1167,1259,Technical support,2026-11-25 11:01:00,customer message
+1657,1361,Account access,2026-10-16 16:01:00,customer message
+522,1120,Technical support,2026-11-11 03:00:00,closed
+301,1069,Billing,2026-10-19 15:00:00,opened
+823,1181,Billing,2026-10-15 15:00:00,opened
+676,1152,Account access,2026-10-10 13:01:00,customer message
+1546,1338,Billing,2026-10-31 21:00:00,agent reply
+611,1139,Technical support,2026-10-08 09:00:00,opened
+251,1057,Account access,2026-11-12 12:00:00,agent reply
+869,1193,Technical support,2026-10-19 14:00:00,opened
+542,1124,Account access,2026-11-19 08:00:00,closed
+16,1003,Billing,2026-10-19 14:00:00,closed
+1507,1328,Technical support,2026-11-19 22:00:00,closed
+565,1128,Technical support,2026-10-12 22:00:00,agent reply
+691,1155,Account access,2026-10-12 16:00:00,opened
+1274,1279,Technical support,2026-11-03 00:00:00,agent reply
+259,1059,Technical support,2026-10-19 05:00:00,agent reply
+1013,1226,Technical support,2026-11-17 03:00:00,agent reply
+189,1044,Account access,2026-10-31 05:00:00,closed
+1770,1389,Billing,2026-10-21 02:00:00,closed
+102,1023,Technical support,2026-11-21 05:00:00,agent reply
+1317,1288,Technical support,2026-11-05 16:01:00,customer message
+807,1178,Technical support,2026-11-13 08:00:00,reopened
+479,1110,Billing,2026-11-23 12:00:00,opened
+1376,1301,Technical support,2026-11-05 15:01:00,customer message
+1049,1234,Billing,2026-10-08 00:00:00,closed
+128,1030,Technical support,2026-10-18 11:00:00,opened
+30,1006,Account access,2026-10-21 13:01:00,customer message
+514,1118,Technical support,2026-11-26 17:01:00,customer message
+1028,1229,Billing,2026-10-24 11:00:00,agent reply
+628,1141,Account access,2026-11-03 20:01:00,customer message
+15,1003,Billing,2026-10-19 12:00:00,agent reply
+1316,1288,Technical support,2026-11-05 16:00:00,opened
+269,1062,Billing,2026-11-09 12:00:00,agent reply
+1406,1309,Account access,2026-11-15 13:00:00,opened
+1473,1321,Account access,2026-11-11 07:00:00,closed
+1813,1400,Billing,2026-11-08 09:00:00,opened
+1109,1247,Account access,2026-11-13 13:01:00,customer message
+1668,1364,Account access,2026-10-24 11:00:00,opened
+467,1107,Technical support,2026-10-06 10:00:00,opened
+1361,1297,Billing,2026-11-27 00:00:00,agent reply
+1157,1256,Technical support,2026-10-26 20:01:00,customer message
+724,1161,Account access,2026-11-19 14:01:00,customer message
+264,1061,Account access,2026-11-14 10:01:00,customer message
+1310,1286,Account access,2026-10-20 11:00:00,agent reply
+1797,1396,Technical support,2026-10-14 08:00:00,reopened
+574,1130,Billing,2026-10-12 20:00:00,closed
+529,1122,Account access,2026-10-27 02:00:00,agent reply
+389,1088,Billing,2026-11-28 15:00:00,opened
+1510,1329,Technical support,2026-10-08 02:00:00,agent reply
+1110,1247,Account access,2026-11-13 16:00:00,agent reply
+1819,1401,Billing,2026-10-17 02:00:00,agent reply
+1012,1226,Technical support,2026-11-15 23:01:00,customer message
+1491,1326,Billing,2026-10-22 10:00:00,closed
+454,1103,Account access,2026-10-23 02:00:00,closed
+909,1201,Technical support,2026-11-18 14:00:00,opened
+572,1130,Billing,2026-10-11 12:01:00,customer message
+1341,1293,Account access,2026-10-06 09:01:00,customer message
+1201,1265,Technical support,2026-10-25 09:00:00,closed
+214,1050,Billing,2026-11-13 14:01:00,customer message
+928,1205,Account access,2026-11-16 15:00:00,closed
+948,1211,Billing,2026-10-13 13:01:00,customer message
+846,1186,Billing,2026-10-24 20:00:00,closed
+1009,1226,Technical support,2026-11-12 03:00:00,agent reply
+759,1170,Technical support,2026-10-13 17:00:00,opened
+689,1154,Account access,2026-11-20 09:00:00,agent reply
+1524,1333,Account access,2026-10-15 14:00:00,opened
+1684,1368,Account access,2026-11-21 11:00:00,opened
+527,1122,Account access,2026-10-26 17:00:00,opened
+117,1027,Technical support,2026-10-20 09:01:00,customer message
+685,1154,Account access,2026-11-16 18:00:00,agent reply
+608,1138,Account access,2026-11-02 17:01:00,customer message
+638,1143,Technical support,2026-11-15 09:00:00,closed
+357,1081,Technical support,2026-11-11 13:00:00,opened
+1483,1324,Billing,2026-11-29 09:01:00,customer message
+895,1197,Account access,2026-11-15 06:00:00,agent reply
+432,1098,Technical support,2026-11-25 11:01:00,customer message
+1800,1396,Technical support,2026-10-16 06:00:00,closed
+962,1214,Technical support,2026-11-08 09:00:00,closed
+1789,1395,Account access,2026-11-07 09:00:00,opened
+524,1121,Billing,2026-10-25 15:01:00,customer message
+419,1095,Billing,2026-10-08 14:00:00,opened
+1901,1417,Account access,2026-10-18 09:01:00,customer message
+1828,1403,Billing,2026-10-29 06:00:00,closed
+1314,1287,Technical support,2026-11-24 18:00:00,agent reply
+541,1124,Account access,2026-11-19 06:00:00,agent reply
+1521,1332,Account access,2026-11-17 12:01:00,customer message
+472,1108,Technical support,2026-10-12 11:01:00,customer message
+1363,1298,Technical support,2026-10-07 11:00:00,opened
+893,1197,Account access,2026-11-14 10:00:00,reopened
+1175,1261,Technical support,2026-10-10 10:01:00,customer message
+1579,1344,Billing,2026-11-11 02:00:00,closed
+1169,1259,Technical support,2026-11-27 13:00:00,closed
+1394,1306,Technical support,2026-10-22 08:00:00,opened
+1319,1288,Technical support,2026-11-07 10:00:00,closed
+456,1104,Account access,2026-11-22 12:01:00,customer message
+881,1195,Account access,2026-11-17 17:00:00,opened
+1611,1351,Technical support,2026-11-15 05:00:00,closed
+1353,1295,Technical support,2026-11-27 15:01:00,customer message
+1570,1343,Account access,2026-10-14 02:00:00,agent reply
+741,1165,Technical support,2026-11-11 20:00:00,agent reply
+1707,1373,Account access,2026-10-18 01:00:00,closed
+758,1169,Account access,2026-11-27 03:00:00,closed
+74,1017,Technical support,2026-11-09 12:00:00,opened
+1112,1248,Account access,2026-10-20 17:00:00,opened
+1304,1285,Technical support,2026-11-20 16:00:00,opened
+89,1020,Account access,2026-10-29 17:01:00,customer message
+825,1181,Billing,2026-10-16 03:00:00,agent reply
+776,1173,Account access,2026-10-25 22:01:00,customer message
+940,1208,Billing,2026-10-20 13:00:00,closed
+1219,1270,Account access,2026-11-23 11:01:00,customer message
+249,1057,Account access,2026-11-11 00:00:00,reopened
+931,1206,Account access,2026-10-12 16:00:00,agent reply
+197,1046,Technical support,2026-10-10 18:00:00,closed
+1600,1349,Technical support,2026-11-04 15:00:00,opened
+1728,1379,Billing,2026-11-05 16:01:00,customer message
+450,1102,Technical support,2026-10-12 01:00:00,closed
+1097,1244,Account access,2026-10-07 08:01:00,customer message
+1555,1340,Account access,2026-10-25 13:00:00,closed
+1445,1315,Account access,2026-11-21 15:00:00,closed
+1045,1233,Technical support,2026-10-15 03:00:00,closed
+147,1033,Billing,2026-10-05 21:00:00,closed
+775,1173,Account access,2026-10-25 22:00:00,reopened
+620,1140,Billing,2026-11-20 04:01:00,customer message
+961,1214,Technical support,2026-11-07 00:00:00,agent reply
+1644,1358,Account access,2026-10-14 11:00:00,opened
+544,1124,Account access,2026-11-20 16:01:00,customer message
+154,1036,Technical support,2026-11-10 15:00:00,opened
+1825,1403,Billing,2026-10-27 10:00:00,opened
+116,1027,Technical support,2026-10-20 09:00:00,opened
+1071,1239,Technical support,2026-10-23 17:01:00,customer message
+1488,1326,Billing,2026-10-21 16:00:00,opened
+1775,1391,Technical support,2026-11-25 11:00:00,opened
+1431,1312,Account access,2026-11-07 16:01:00,customer message
+334,1076,Technical support,2026-11-12 01:01:00,customer message
+407,1093,Technical support,2026-10-25 09:00:00,opened
+1702,1372,Account access,2026-11-19 14:00:00,agent reply
+1563,1341,Billing,2026-10-26 11:00:00,closed
+69,1015,Technical support,2026-11-12 14:00:00,closed
+1723,1378,Account access,2026-10-11 12:00:00,opened
+265,1061,Account access,2026-11-15 01:00:00,agent reply
+1332,1291,Technical support,2026-10-09 16:00:00,opened
+743,1166,Account access,2026-10-27 16:00:00,opened
+1562,1341,Billing,2026-10-25 19:00:00,agent reply
+1872,1412,Technical support,2026-11-09 10:00:00,opened
+1288,1281,Account access,2026-10-22 04:00:00,reopened
+870,1193,Technical support,2026-10-19 14:01:00,customer message
+1293,1282,Billing,2026-11-24 10:01:00,customer message
+1900,1417,Account access,2026-10-18 09:00:00,opened
+1568,1343,Account access,2026-10-13 13:00:00,opened
+1505,1328,Technical support,2026-11-19 00:01:00,customer message
+778,1173,Account access,2026-10-28 01:00:00,closed
+1594,1347,Billing,2026-10-29 07:00:00,agent reply
+955,1213,Technical support,2026-10-12 09:00:00,opened
+1757,1386,Technical support,2026-10-21 21:00:00,agent reply
+1565,1342,Technical support,2026-11-27 15:01:00,customer message
+1493,1327,Technical support,2026-11-13 09:01:00,customer message
+1713,1375,Technical support,2026-10-19 08:01:00,customer message
+1342,1293,Account access,2026-10-06 21:00:00,agent reply
+81,1018,Account access,2026-11-01 01:00:00,closed
+1489,1326,Billing,2026-10-21 16:01:00,customer message
+1804,1397,Billing,2026-11-13 03:00:00,closed
+1107,1246,Billing,2026-10-24 12:00:00,closed
+487,1111,Technical support,2026-10-30 14:00:00,agent reply
+954,1212,Account access,2026-10-18 13:00:00,closed
+429,1097,Account access,2026-10-25 08:00:00,agent reply
+536,1123,Technical support,2026-10-20 14:01:00,customer message
+1330,1290,Account access,2026-11-10 13:00:00,agent reply
+837,1184,Account access,2026-11-10 13:00:00,agent reply
+233,1054,Technical support,2026-10-12 21:00:00,reopened
+658,1147,Billing,2026-11-03 23:00:00,closed
+555,1126,Technical support,2026-11-21 13:00:00,opened
+905,1200,Account access,2026-10-13 15:00:00,opened
+1846,1406,Technical support,2026-10-08 10:00:00,agent reply
+594,1134,Account access,2026-10-09 00:00:00,closed
+1308,1286,Account access,2026-10-20 09:00:00,opened
+901,1199,Account access,2026-10-24 09:00:00,opened
+276,1063,Billing,2026-11-11 16:01:00,customer message
+1378,1301,Technical support,2026-11-07 13:00:00,closed
+1481,1323,Technical support,2026-11-24 08:00:00,closed
+477,1109,Billing,2026-10-29 13:00:00,agent reply
+451,1103,Account access,2026-10-21 13:00:00,opened
+270,1062,Billing,2026-11-11 09:00:00,closed
+46,1010,Billing,2026-10-11 16:00:00,closed
+1503,1328,Technical support,2026-11-18 17:00:00,closed
+1069,1238,Billing,2026-10-23 19:00:00,closed
+379,1085,Billing,2026-11-26 20:00:00,agent reply
+391,1089,Technical support,2026-11-13 16:00:00,opened
+380,1085,Billing,2026-11-28 13:00:00,closed
+190,1045,Technical support,2026-11-20 15:00:00,opened
+397,1090,Technical support,2026-10-16 06:00:00,agent reply
+1634,1356,Technical support,2026-11-08 06:00:00,agent reply
+1125,1250,Technical support,2026-11-07 11:01:00,customer message
+1835,1404,Billing,2026-11-29 12:00:00,agent reply
+1466,1321,Account access,2026-11-07 14:00:00,opened
+483,1110,Billing,2026-11-28 10:00:00,reopened
+408,1093,Technical support,2026-10-25 09:01:00,customer message
+981,1219,Technical support,2026-11-10 02:00:00,agent reply
+241,1056,Account access,2026-11-19 17:00:00,opened
+485,1111,Technical support,2026-10-30 11:00:00,opened
+84,1019,Billing,2026-11-24 04:00:00,agent reply
+1022,1229,Billing,2026-10-19 13:00:00,opened
+1053,1235,Billing,2026-10-28 22:00:00,closed
+1226,1271,Technical support,2026-11-06 16:00:00,opened
+806,1178,Technical support,2026-11-11 04:00:00,closed
+1276,1280,Account access,2026-10-19 13:00:00,opened
+1868,1411,Technical support,2026-11-16 11:00:00,opened
+1624,1355,Technical support,2026-11-15 17:00:00,opened
+1653,1360,Technical support,2026-10-25 15:01:00,customer message
+1727,1379,Billing,2026-11-05 16:00:00,opened
+1246,1274,Account access,2026-11-13 23:00:00,agent reply
+4,1001,Billing,2026-11-15 09:00:00,closed
+370,1083,Billing,2026-10-26 11:01:00,customer message
+1626,1355,Technical support,2026-11-16 01:00:00,agent reply
+1420,1310,Account access,2026-11-02 11:00:00,agent reply
+1777,1391,Technical support,2026-11-25 19:00:00,agent reply
+1574,1343,Account access,2026-10-17 01:00:00,agent reply
+586,1132,Technical support,2026-10-24 09:00:00,closed
+1232,1272,Technical support,2026-11-24 06:00:00,agent reply
+1776,1391,Technical support,2026-11-25 11:01:00,customer message
+99,1022,Billing,2026-10-27 13:00:00,closed
+1892,1416,Account access,2026-11-09 14:00:00,opened
+1898,1416,Account access,2026-11-13 22:00:00,agent reply
+289,1066,Billing,2026-11-23 07:00:00,agent reply
+1052,1235,Billing,2026-10-26 23:00:00,agent reply
+554,1125,Billing,2026-11-29 16:00:00,closed
+1196,1265,Technical support,2026-10-21 22:00:00,agent reply
+420,1095,Billing,2026-10-08 14:01:00,customer message
+1248,1275,Account access,2026-11-25 11:00:00,opened
+1088,1242,Billing,2026-10-16 14:00:00,opened
+683,1154,Account access,2026-11-16 16:00:00,opened
+677,1152,Account access,2026-10-11 03:00:00,agent reply
+1191,1264,Technical support,2026-11-27 19:01:00,customer message
+1798,1396,Technical support,2026-10-14 08:01:00,customer message
+1207,1267,Account access,2026-10-10 16:01:00,customer message
+622,1140,Billing,2026-11-22 20:00:00,closed
+960,1214,Technical support,2026-11-06 09:01:00,customer message
+1768,1389,Billing,2026-10-19 15:01:00,customer message
+917,1203,Billing,2026-10-22 13:00:00,opened
+495,1113,Technical support,2026-10-12 20:00:00,agent reply
+1795,1396,Technical support,2026-10-10 17:00:00,agent reply
+609,1138,Account access,2026-11-03 07:00:00,agent reply
+1915,1419,Technical support,2026-10-19 06:00:00,closed
+1680,1367,Technical support,2026-10-23 09:00:00,opened
+561,1127,Account access,2026-10-24 15:00:00,agent reply
+884,1195,Account access,2026-11-19 23:00:00,closed
+165,1038,Technical support,2026-11-03 16:00:00,closed
+1426,1311,Technical support,2026-10-27 07:00:00,reopened
+1587,1345,Technical support,2026-11-25 04:00:00,closed
+1859,1408,Billing,2026-11-26 00:00:00,closed
+1862,1409,Technical support,2026-10-13 20:00:00,agent reply
+1062,1237,Account access,2026-10-22 14:00:00,opened
+984,1220,Technical support,2026-11-03 17:01:00,customer message
+1318,1288,Technical support,2026-11-05 17:00:00,agent reply
+1167,1259,Technical support,2026-11-25 11:01:00,customer message
+701,1157,Account access,2026-11-22 17:00:00,agent reply
+1162,1257,Billing,2026-10-07 23:00:00,agent reply
+1593,1347,Billing,2026-10-28 11:01:00,customer message
+950,1211,Billing,2026-10-15 11:00:00,closed
+167,1039,Billing,2026-10-26 11:01:00,customer message
+1557,1341,Billing,2026-10-20 17:01:00,customer message
+1385,1303,Billing,2026-11-29 05:00:00,agent reply
+1400,1307,Technical support,2026-10-28 11:00:00,agent reply
+1891,1415,Billing,2026-11-10 06:00:00,closed
+385,1087,Billing,2026-10-19 16:00:00,opened
+1843,1405,Billing,2026-11-02 05:00:00,closed
+1122,1249,Account access,2026-10-19 13:00:00,agent reply
+892,1197,Account access,2026-11-11 19:00:00,closed
+760,1170,Technical support,2026-10-13 17:01:00,customer message
+1344,1294,Billing,2026-11-14 17:00:00,opened
+171,1040,Account access,2026-10-13 10:01:00,customer message
+1885,1415,Billing,2026-11-04 11:01:00,customer message
+449,1102,Technical support,2026-10-10 19:00:00,agent reply
+396,1090,Technical support,2026-10-15 15:01:00,customer message
+50,1011,Account access,2026-11-28 21:00:00,closed
+1788,1394,Technical support,2026-10-18 08:00:00,closed
+111,1025,Billing,2026-10-29 10:00:00,closed
+263,1061,Account access,2026-11-14 10:00:00,opened
+359,1081,Technical support,2026-11-12 04:00:00,agent reply
+760,1170,Technical support,2026-10-13 17:01:00,customer message
+1273,1279,Technical support,2026-11-02 10:01:00,customer message
+1543,1337,Billing,2026-10-15 19:00:00,closed
+1502,1328,Technical support,2026-11-17 04:00:00,agent reply
+12,1002,Billing,2026-11-28 03:00:00,closed
+1468,1321,Account access,2026-11-08 09:00:00,agent reply
+344,1078,Account access,2026-11-02 12:00:00,closed
+688,1154,Account access,2026-11-19 12:01:00,customer message
+1083,1241,Billing,2026-11-23 12:01:00,customer message
+652,1146,Technical support,2026-10-24 14:01:00,customer message
+1738,1381,Billing,2026-10-18 12:00:00,closed
+1648,1359,Technical support,2026-11-04 08:00:00,opened
+356,1080,Billing,2026-11-10 12:00:00,closed
+244,1056,Account access,2026-11-20 11:00:00,closed
+80,1018,Account access,2026-10-30 16:00:00,agent reply
+745,1166,Account access,2026-10-28 10:00:00,agent reply
+145,1033,Billing,2026-10-05 08:01:00,customer message
+861,1190,Technical support,2026-11-25 06:00:00,agent reply
+1254,1276,Account access,2026-11-03 01:00:00,agent reply
+1253,1276,Account access,2026-11-02 12:01:00,customer message
+772,1173,Account access,2026-10-21 17:01:00,customer message
+227,1053,Billing,2026-10-10 11:00:00,agent reply
+627,1141,Account access,2026-11-03 20:00:00,reopened
+774,1173,Account access,2026-10-24 00:00:00,closed
+751,1168,Account access,2026-11-23 08:00:00,opened
+1249,1275,Account access,2026-11-25 11:01:00,customer message
+1272,1279,Technical support,2026-11-02 10:00:00,opened
+1438,1314,Billing,2026-11-05 09:00:00,opened
+1040,1232,Account access,2026-11-19 01:00:00,agent reply
+1153,1256,Technical support,2026-10-22 08:01:00,customer message
+1762,1387,Account access,2026-11-05 19:00:00,closed
+1329,1290,Account access,2026-11-10 10:01:00,customer message
+1667,1363,Account access,2026-10-21 17:00:00,closed
+302,1069,Billing,2026-10-19 15:01:00,customer message
+315,1073,Billing,2026-10-22 05:00:00,agent reply
+388,1087,Billing,2026-10-20 11:00:00,closed
+757,1169,Account access,2026-11-25 19:00:00,agent reply
+604,1137,Technical support,2026-11-12 17:01:00,customer message
+682,1153,Billing,2026-10-14 00:00:00,closed
+229,1054,Technical support,2026-10-09 11:00:00,opened
+366,1082,Technical support,2026-10-23 13:01:00,customer message
+744,1166,Account access,2026-10-27 16:01:00,customer message
+1365,1298,Technical support,2026-10-07 21:00:00,agent reply
+1007,1226,Technical support,2026-11-11 16:00:00,opened
+325,1075,Technical support,2026-10-07 14:00:00,opened
+1717,1376,Billing,2026-10-16 14:01:00,customer message
+1882,1414,Billing,2026-11-01 01:00:00,agent reply
+655,1147,Billing,2026-11-02 17:00:00,opened
+1368,1299,Technical support,2026-10-08 13:01:00,customer message
+943,1210,Account access,2026-11-08 10:00:00,opened
+969,1216,Billing,2026-10-07 04:00:00,agent reply
+331,1076,Technical support,2026-11-08 23:00:00,agent reply
+1093,1243,Technical support,2026-11-09 13:01:00,customer message
+1336,1292,Account access,2026-10-29 08:00:00,opened
+104,1024,Technical support,2026-10-11 12:00:00,opened
+1294,1282,Billing,2026-11-25 14:00:00,agent reply
+925,1205,Account access,2026-11-15 08:00:00,opened
+1544,1338,Billing,2026-10-31 10:00:00,opened
+733,1163,Billing,2026-10-14 02:00:00,agent reply
+1475,1322,Account access,2026-11-02 16:01:00,customer message
+75,1017,Technical support,2026-11-09 12:01:00,customer message
+374,1084,Billing,2026-10-14 08:01:00,customer message
+828,1182,Technical support,2026-11-01 12:01:00,customer message
+1094,1243,Technical support,2026-11-09 16:00:00,agent reply
+763,1171,Billing,2026-11-02 16:00:00,opened
+1455,1318,Billing,2026-10-17 11:01:00,customer message
+887,1196,Technical support,2026-10-12 03:00:00,agent reply
+930,1206,Account access,2026-10-12 09:01:00,customer message
+1856,1408,Billing,2026-11-23 01:00:00,reopened
+1106,1246,Billing,2026-10-23 15:00:00,agent reply
+332,1076,Technical support,2026-11-10 03:00:00,closed
+182,1043,Billing,2026-11-04 14:00:00,opened
+735,1164,Account access,2026-11-06 08:00:00,opened
+349,1079,Technical support,2026-11-17 10:00:00,opened
+897,1198,Account access,2026-11-15 09:00:00,opened
+207,1048,Billing,2026-11-28 09:01:00,customer message
+1295,1282,Billing,2026-11-26 09:00:00,closed
+983,1220,Technical support,2026-11-03 17:00:00,opened
+1,1001,Billing,2026-11-14 08:00:00,opened
+490,1112,Billing,2026-11-14 09:01:00,customer message
+540,1124,Account access,2026-11-18 15:01:00,customer message
+21,1005,Billing,2026-10-22 10:00:00,opened
+782,1174,Account access,2026-10-30 12:00:00,closed
+1698,1371,Technical support,2026-10-19 13:00:00,agent reply
+1170,1260,Billing,2026-10-14 15:00:00,opened
+1221,1270,Account access,2026-11-24 04:00:00,closed
+1181,1262,Technical support,2026-11-03 23:00:00,closed
+39,1008,Billing,2026-10-30 02:00:00,agent reply
+1039,1232,Account access,2026-11-18 13:01:00,customer message
+180,1042,Billing,2026-11-08 17:00:00,agent reply
+317,1074,Account access,2026-11-24 14:00:00,opened
+1067,1238,Billing,2026-10-22 16:01:00,customer message
+1759,1387,Account access,2026-11-03 10:00:00,opened
+193,1045,Technical support,2026-11-21 09:00:00,closed
+577,1131,Technical support,2026-10-05 21:00:00,agent reply
+1019,1228,Technical support,2026-10-11 16:01:00,customer message
+578,1131,Technical support,2026-10-06 15:00:00,closed
+1688,1369,Technical support,2026-11-09 12:00:00,opened
+361,1082,Technical support,2026-10-18 15:00:00,opened
+978,1218,Billing,2026-10-16 11:00:00,closed
+1518,1331,Account access,2026-11-09 04:00:00,agent reply
+1279,1280,Account access,2026-10-20 17:00:00,closed
+1821,1402,Account access,2026-10-29 09:00:00,opened
+818,1179,Billing,2026-11-26 14:00:00,closed
+715,1159,Technical support,2026-10-26 23:00:00,reopened
+1140,1253,Technical support,2026-11-22 17:00:00,opened
+1839,1405,Billing,2026-10-31 01:00:00,closed
+1408,1309,Account access,2026-11-16 02:00:00,agent reply
+986,1220,Technical support,2026-11-04 14:00:00,closed
+181,1042,Billing,2026-11-09 04:00:00,closed
+1550,1339,Billing,2026-10-18 08:00:00,agent reply
+1905,1417,Account access,2026-10-21 04:01:00,customer message
+809,1178,Technical support,2026-11-15 00:00:00,agent reply
+590,1133,Account access,2026-11-12 12:00:00,closed
+1185,1263,Account access,2026-10-25 21:00:00,closed
+783,1175,Technical support,2026-10-20 12:00:00,opened
+58,1013,Billing,2026-11-24 22:00:00,closed
+1042,1233,Technical support,2026-10-14 14:00:00,opened
+547,1125,Billing,2026-11-18 12:00:00,opened
+1784,1393,Technical support,2026-10-10 23:00:00,closed
+1235,1272,Technical support,2026-11-26 10:01:00,customer message
+673,1151,Billing,2026-10-23 07:00:00,agent reply
+254,1058,Account access,2026-10-14 12:01:00,customer message
+103,1023,Technical support,2026-11-21 17:00:00,closed
+164,1038,Technical support,2026-11-03 12:00:00,agent reply
+239,1055,Account access,2026-10-20 18:00:00,agent reply
+964,1215,Billing,2026-11-13 16:01:00,customer message
+1429,1311,Technical support,2026-10-29 07:00:00,closed
+1055,1236,Technical support,2026-11-10 09:01:00,customer message
+543,1124,Account access,2026-11-20 16:00:00,reopened
+484,1110,Billing,2026-11-28 10:01:00,customer message
+1492,1327,Technical support,2026-11-13 09:00:00,opened
+1416,1310,Account access,2026-10-28 18:00:00,agent reply
+1747,1384,Billing,2026-10-20 12:00:00,opened
+1093,1243,Technical support,2026-11-09 13:01:00,customer message
+225,1053,Billing,2026-10-09 15:00:00,opened
+612,1139,Technical support,2026-10-08 09:01:00,customer message
+327,1075,Technical support,2026-10-07 15:00:00,agent reply
+27,1006,Account access,2026-10-18 12:00:00,agent reply
+185,1043,Billing,2026-11-05 03:00:00,closed
+277,1063,Billing,2026-11-11 19:00:00,agent reply
+398,1090,Technical support,2026-10-16 23:00:00,closed
+330,1076,Technical support,2026-11-08 11:01:00,customer message
+515,1118,Technical support,2026-11-27 02:00:00,agent reply
+580,1131,Technical support,2026-10-07 01:01:00,customer message
+353,1080,Billing,2026-11-09 12:00:00,opened
+1187,1264,Technical support,2026-11-24 13:01:00,customer message
+820,1180,Technical support,2026-10-21 08:01:00,customer message
+1103,1245,Account access,2026-11-13 04:00:00,closed
+492,1112,Billing,2026-11-16 15:00:00,closed
+1188,1264,Technical support,2026-11-24 16:00:00,agent reply
+731,1163,Billing,2026-10-13 12:00:00,opened
+1135,1251,Technical support,2026-11-29 10:00:00,closed
+1708,1374,Account access,2026-10-23 12:00:00,opened
+1032,1230,Account access,2026-10-20 12:00:00,agent reply
+814,1179,Billing,2026-11-20 00:00:00,closed
+557,1126,Technical support,2026-11-22 01:00:00,agent reply
+1059,1236,Technical support,2026-11-11 07:01:00,customer message
+1692,1370,Billing,2026-11-11 11:00:00,opened
+1889,1415,Billing,2026-11-09 10:01:00,customer message
+535,1123,Technical support,2026-10-20 14:00:00,opened
+817,1179,Billing,2026-11-25 22:00:00,agent reply
+659,1148,Account access,2026-11-12 08:00:00,opened
+205,1047,Technical support,2026-10-14 13:00:00,closed
+1766,1388,Account access,2026-11-20 19:00:00,closed
+1661,1362,Technical support,2026-11-23 12:01:00,customer message
+393,1089,Technical support,2026-11-14 06:00:00,agent reply
+1357,1296,Billing,2026-10-13 17:00:00,agent reply
+90,1020,Account access,2026-10-30 08:00:00,agent reply
+63,1014,Billing,2026-11-27 11:01:00,customer message
+1182,1263,Account access,2026-10-23 14:00:00,opened
+1810,1399,Billing,2026-11-11 08:01:00,customer message
+472,1108,Technical support,2026-10-12 11:01:00,customer message
+511,1117,Account access,2026-11-16 11:00:00,agent reply
+303,1069,Billing,2026-10-20 03:00:00,agent reply
+1335,1291,Technical support,2026-10-11 18:00:00,closed
+252,1057,Account access,2026-11-13 04:00:00,closed
+1741,1382,Billing,2026-10-18 06:00:00,agent reply
+1142,1253,Technical support,2026-11-23 08:00:00,agent reply
+629,1141,Account access,2026-11-04 15:00:00,agent reply
+1911,1418,Account access,2026-10-23 16:00:00,closed
+1836,1405,Billing,2026-10-29 11:00:00,opened
+457,1104,Account access,2026-11-23 02:00:00,agent reply
+419,1095,Billing,2026-10-08 14:00:00,opened
+1166,1259,Technical support,2026-11-25 11:00:00,opened
+1260,1277,Billing,2026-10-19 08:00:00,reopened
+1675,1365,Technical support,2026-11-10 06:00:00,closed
+363,1082,Technical support,2026-10-18 21:00:00,agent reply
+1051,1235,Billing,2026-10-26 13:01:00,customer message
+1211,1268,Billing,2026-11-26 16:01:00,customer message
+700,1157,Account access,2026-11-22 15:01:00,customer message
+392,1089,Technical support,2026-11-13 16:01:00,customer message
+31,1006,Account access,2026-10-23 04:00:00,agent reply
+1070,1239,Technical support,2026-10-23 17:00:00,opened
+1625,1355,Technical support,2026-11-15 17:01:00,customer message
+742,1165,Technical support,2026-11-13 01:00:00,closed
+842,1185,Technical support,2026-10-08 04:00:00,closed
+444,1101,Billing,2026-11-08 14:01:00,customer message
+1912,1419,Technical support,2026-10-17 16:00:00,opened
+1195,1265,Technical support,2026-10-21 17:01:00,customer message
+52,1012,Technical support,2026-10-22 09:01:00,customer message
+473,1108,Technical support,2026-10-13 02:00:00,agent reply
+44,1010,Billing,2026-10-10 09:01:00,customer message
+126,1029,Billing,2026-11-10 05:00:00,agent reply
+1831,1404,Billing,2026-11-21 10:00:00,agent reply
+1301,1284,Billing,2026-10-10 12:01:00,customer message
+850,1187,Account access,2026-11-15 07:00:00,closed
+1150,1255,Billing,2026-11-03 06:00:00,agent reply
+1058,1236,Technical support,2026-11-11 07:00:00,reopened
+132,1031,Account access,2026-11-15 15:00:00,opened
+829,1182,Technical support,2026-11-02 03:00:00,agent reply
+1707,1373,Account access,2026-10-18 01:00:00,closed
+1285,1281,Account access,2026-10-20 09:01:00,customer message
+1865,1410,Technical support,2026-11-10 13:01:00,customer message
+1763,1388,Account access,2026-11-19 09:00:00,opened
+23,1005,Billing,2026-10-23 00:00:00,agent reply
+970,1216,Billing,2026-10-08 08:00:00,closed
+833,1183,Account access,2026-10-29 17:00:00,agent reply
+266,1061,Account access,2026-11-16 13:00:00,closed
+601,1136,Billing,2026-10-24 15:00:00,agent reply
+1620,1354,Technical support,2026-11-24 08:00:00,opened
+1002,1224,Technical support,2026-10-15 00:00:00,closed
+661,1148,Account access,2026-11-12 11:00:00,agent reply
+646,1144,Billing,2026-11-20 00:00:00,closed
+1884,1415,Billing,2026-11-04 11:00:00,opened
+1645,1358,Account access,2026-10-14 11:01:00,customer message
+1096,1244,Account access,2026-10-07 08:00:00,opened
+1448,1316,Technical support,2026-10-10 02:00:00,agent reply
+203,1047,Technical support,2026-10-13 15:01:00,customer message
+987,1221,Technical support,2026-10-12 16:00:00,opened
+228,1053,Billing,2026-10-12 00:00:00,closed
+800,1177,Account access,2026-10-13 04:01:00,customer message
+1703,1372,Account access,2026-11-19 15:00:00,closed
+991,1222,Account access,2026-10-19 13:00:00,opened
+13,1003,Billing,2026-10-18 16:00:00,opened
+125,1029,Billing,2026-11-09 12:01:00,customer message
+144,1033,Billing,2026-10-05 08:00:00,opened
+1783,1393,Technical support,2026-10-09 11:00:00,agent reply
+1149,1255,Billing,2026-11-02 15:01:00,customer message
+105,1024,Technical support,2026-10-11 12:01:00,customer message
+632,1142,Account access,2026-11-18 09:01:00,customer message
+97,1022,Billing,2026-10-26 12:01:00,customer message
+256,1058,Account access,2026-10-15 22:00:00,closed
+564,1128,Technical support,2026-10-12 16:01:00,customer message
+1554,1340,Account access,2026-10-24 11:00:00,agent reply
+1303,1284,Billing,2026-10-11 05:00:00,closed
+973,1217,Technical support,2026-11-05 18:00:00,agent reply
+876,1193,Technical support,2026-10-24 07:00:00,closed
+1454,1318,Billing,2026-10-17 11:00:00,opened
+32,1006,Account access,2026-10-23 20:00:00,closed
+1358,1296,Billing,2026-10-14 12:00:00,closed
+1020,1228,Technical support,2026-10-11 23:00:00,agent reply
+267,1062,Billing,2026-11-09 09:00:00,opened
+307,1071,Billing,2026-11-29 12:00:00,opened
+694,1155,Account access,2026-10-14 12:00:00,closed
+1545,1338,Billing,2026-10-31 10:01:00,customer message
+526,1121,Billing,2026-10-26 21:00:00,closed
+406,1092,Account access,2026-10-23 11:00:00,closed
+365,1082,Technical support,2026-10-23 13:00:00,reopened
+1669,1364,Account access,2026-10-24 11:01:00,customer message
+1018,1228,Technical support,2026-10-11 16:00:00,opened
+94,1021,Billing,2026-11-10 03:00:00,agent reply
+1604,1350,Account access,2026-10-13 17:00:00,opened
+1117,1248,Account access,2026-10-24 11:01:00,customer message
+878,1194,Technical support,2026-10-21 09:01:00,customer message
+856,1189,Account access,2026-10-10 13:01:00,customer message
+221,1052,Technical support,2026-11-16 12:00:00,opened
+42,1009,Account access,2026-11-29 17:01:00,customer message
+1190,1264,Technical support,2026-11-27 19:00:00,reopened
+1359,1297,Billing,2026-11-24 08:00:00,opened
+1197,1265,Technical support,2026-10-22 20:00:00,closed
+847,1187,Account access,2026-11-13 10:00:00,opened
+312,1072,Billing,2026-10-08 08:00:00,closed
+1748,1384,Billing,2026-10-20 12:01:00,customer message
+827,1182,Technical support,2026-11-01 12:00:00,opened
+1730,1379,Billing,2026-11-07 01:00:00,closed
+93,1021,Billing,2026-11-09 09:01:00,customer message
+123,1028,Technical support,2026-10-11 10:00:00,closed
+873,1193,Technical support,2026-10-23 14:00:00,reopened
+1243,1273,Billing,2026-11-29 09:01:00,customer message
+1475,1322,Account access,2026-11-02 16:01:00,customer message
+1608,1351,Technical support,2026-11-13 12:00:00,opened
+1880,1414,Billing,2026-10-31 12:00:00,opened
+1152,1256,Technical support,2026-10-22 08:00:00,opened
+1164,1258,Billing,2026-11-28 17:00:00,opened
+1075,1240,Billing,2026-10-07 14:01:00,customer message
+1375,1301,Technical support,2026-11-05 15:00:00,opened
+1156,1256,Technical support,2026-10-26 20:00:00,reopened
+1139,1252,Billing,2026-11-14 08:00:00,closed
+322,1074,Account access,2026-11-27 23:01:00,customer message
+1034,1231,Billing,2026-11-09 17:00:00,opened
+1512,1330,Account access,2026-11-10 17:00:00,opened
+1148,1255,Billing,2026-11-02 15:00:00,opened
+109,1025,Billing,2026-10-28 16:01:00,customer message
+1066,1238,Billing,2026-10-22 16:00:00,opened
+94,1021,Billing,2026-11-10 03:00:00,agent reply
+1390,1305,Account access,2026-10-27 08:00:00,opened
+1716,1376,Billing,2026-10-16 14:00:00,opened
+799,1177,Account access,2026-10-13 04:00:00,reopened
+736,1164,Account access,2026-11-06 08:01:00,customer message
+208,1048,Billing,2026-11-29 17:00:00,agent reply
+1894,1416,Account access,2026-11-10 08:00:00,agent reply
+1278,1280,Account access,2026-10-19 14:00:00,agent reply
+1860,1409,Technical support,2026-10-13 12:00:00,opened
+1660,1362,Technical support,2026-11-23 12:00:00,opened
+1241,1273,Billing,2026-11-27 23:00:00,closed
+1495,1327,Technical support,2026-11-15 20:00:00,closed
+335,1076,Technical support,2026-11-13 17:00:00,agent reply
+1340,1293,Account access,2026-10-06 09:00:00,opened
+1398,1307,Technical support,2026-10-28 10:00:00,opened
+1399,1307,Technical support,2026-10-28 10:01:00,customer message
+403,1092,Account access,2026-10-22 09:00:00,opened
+1599,1348,Billing,2026-10-09 11:00:00,closed
+1552,1340,Account access,2026-10-24 08:00:00,opened
+1530,1334,Billing,2026-11-13 00:00:00,agent reply
+872,1193,Technical support,2026-10-21 08:00:00,closed
+1280,1280,Account access,2026-10-23 13:00:00,reopened
+1695,1370,Billing,2026-11-13 08:00:00,closed
+243,1056,Account access,2026-11-20 10:00:00,agent reply
+134,1031,Account access,2026-11-16 08:00:00,agent reply
+988,1221,Technical support,2026-10-12 16:01:00,customer message
+1852,1408,Billing,2026-11-19 11:00:00,opened
+446,1101,Billing,2026-11-10 22:00:00,closed
+1551,1339,Billing,2026-10-19 14:00:00,closed
+582,1131,Technical support,2026-10-09 05:00:00,closed
+607,1138,Account access,2026-11-02 17:00:00,opened
+77,1017,Technical support,2026-11-11 11:00:00,closed
+1472,1321,Account access,2026-11-10 15:00:00,agent reply
+1128,1251,Technical support,2026-11-26 10:00:00,opened
+653,1146,Technical support,2026-10-24 23:00:00,agent reply
+137,1031,Account access,2026-11-18 21:01:00,customer message
+1638,1357,Billing,2026-10-20 21:00:00,agent reply
+98,1022,Billing,2026-10-27 02:00:00,agent reply
+595,1135,Technical support,2026-10-09 08:00:00,opened
+87,1019,Billing,2026-11-28 07:01:00,customer message
+766,1171,Billing,2026-11-03 08:00:00,closed
+998,1223,Account access,2026-10-13 20:00:00,closed
+470,1107,Technical support,2026-10-07 03:00:00,closed
+1497,1327,Technical support,2026-11-16 19:01:00,customer message
+918,1203,Billing,2026-10-22 13:01:00,customer message
+718,1159,Technical support,2026-10-28 21:00:00,closed
+423,1096,Technical support,2026-10-06 14:00:00,opened
+533,1122,Account access,2026-10-30 00:00:00,agent reply
+866,1192,Billing,2026-10-26 15:01:00,customer message
+919,1203,Billing,2026-10-22 20:00:00,agent reply
+1452,1317,Technical support,2026-11-19 22:00:00,agent reply
+605,1137,Technical support,2026-11-13 01:00:00,agent reply
+45,1010,Billing,2026-10-10 22:00:00,agent reply
+1837,1405,Billing,2026-10-29 11:01:00,customer message
+1198,1265,Technical support,2026-10-23 18:00:00,reopened
+1773,1390,Account access,2026-11-13 08:00:00,agent reply
+1176,1261,Technical support,2026-10-10 12:00:00,agent reply
+996,1223,Account access,2026-10-11 14:01:00,customer message
+62,1014,Billing,2026-11-27 11:00:00,opened
+985,1220,Technical support,2026-11-04 07:00:00,agent reply
+504,1115,Account access,2026-11-27 23:00:00,closed
+860,1190,Technical support,2026-11-24 13:01:00,customer message
+488,1111,Technical support,2026-11-01 04:00:00,closed
+1559,1341,Billing,2026-10-21 09:00:00,closed
+213,1050,Billing,2026-11-13 14:00:00,opened
+630,1141,Account access,2026-11-05 07:00:00,closed
+1640,1357,Billing,2026-10-23 06:00:00,reopened
+1247,1274,Account access,2026-11-15 10:00:00,closed
+1105,1246,Billing,2026-10-23 14:01:00,customer message
+1238,1273,Billing,2026-11-25 15:00:00,opened
+710,1158,Account access,2026-10-17 04:00:00,closed
+478,1109,Billing,2026-10-31 13:00:00,closed
+49,1011,Account access,2026-11-27 22:00:00,agent reply
+840,1185,Technical support,2026-10-05 08:01:00,customer message
+1672,1365,Technical support,2026-11-09 12:00:00,opened
+1547,1338,Billing,2026-11-02 10:00:00,closed
+503,1115,Account access,2026-11-26 23:00:00,agent reply
+1677,1366,Account access,2026-11-08 14:01:00,customer message
+1011,1226,Technical support,2026-11-15 23:00:00,reopened
+755,1169,Account access,2026-11-25 14:00:00,opened
+951,1212,Account access,2026-10-16 08:00:00,opened
+1642,1357,Billing,2026-10-24 09:00:00,agent reply
+623,1141,Account access,2026-10-31 17:00:00,opened
+1714,1375,Technical support,2026-10-19 14:00:00,agent reply
+411,1094,Billing,2026-11-18 11:00:00,opened
+1425,1311,Technical support,2026-10-26 04:00:00,closed
+1237,1272,Technical support,2026-11-28 18:00:00,closed
+936,1207,Billing,2026-10-07 06:00:00,closed
+1128,1251,Technical support,2026-11-26 10:00:00,opened
+1750,1384,Billing,2026-10-21 17:00:00,closed
+637,1143,Technical support,2026-11-15 01:00:00,agent reply
+579,1131,Technical support,2026-10-07 01:00:00,reopened
+953,1212,Account access,2026-10-16 13:00:00,agent reply
+1618,1353,Account access,2026-10-06 17:00:00,agent reply
+822,1180,Technical support,2026-10-22 18:00:00,closed
+1080,1240,Billing,2026-10-10 22:00:00,agent reply
+1509,1329,Technical support,2026-10-07 17:01:00,customer message
+458,1104,Account access,2026-11-23 19:00:00,closed
+1829,1404,Billing,2026-11-20 08:00:00,opened
+108,1025,Billing,2026-10-28 16:00:00,opened
+1910,1418,Account access,2026-10-23 13:00:00,agent reply
+1282,1280,Account access,2026-10-24 13:00:00,agent reply
+764,1171,Billing,2026-11-02 16:01:00,customer message
+1244,1274,Account access,2026-11-13 15:00:00,opened
+1838,1405,Billing,2026-10-30 02:00:00,agent reply
+656,1147,Billing,2026-11-02 17:01:00,customer message
+853,1188,Account access,2026-10-25 03:00:00,agent reply
+1194,1265,Technical support,2026-10-21 17:00:00,opened
+1320,1289,Technical support,2026-10-20 10:00:00,opened
+460,1105,Billing,2026-11-04 16:01:00,customer message
+859,1190,Technical support,2026-11-24 13:00:00,opened
+73,1016,Account access,2026-11-16 04:00:00,closed
+367,1082,Technical support,2026-10-25 05:00:00,agent reply
+308,1071,Billing,2026-11-29 12:01:00,customer message
+1229,1271,Technical support,2026-11-08 13:00:00,closed
+746,1166,Account access,2026-10-29 11:00:00,closed
+967,1216,Billing,2026-10-06 15:00:00,opened
+1275,1279,Technical support,2026-11-03 06:00:00,closed
+1129,1251,Technical support,2026-11-26 10:01:00,customer message
+34,1007,Billing,2026-10-21 15:01:00,customer message
+1577,1344,Billing,2026-11-09 13:01:00,customer message
+1646,1358,Account access,2026-10-15 01:00:00,agent reply
+1043,1233,Technical support,2026-10-14 14:01:00,customer message
+1774,1390,Account access,2026-11-14 15:00:00,closed
+237,1055,Account access,2026-10-20 12:00:00,opened
+211,1049,Billing,2026-10-31 01:00:00,agent reply
+523,1121,Billing,2026-10-25 15:00:00,opened
+323,1074,Account access,2026-11-28 16:00:00,agent reply
+754,1168,Account access,2026-11-25 19:00:00,closed
+1372,1300,Account access,2026-11-01 15:01:00,customer message
+1177,1261,Technical support,2026-10-11 04:00:00,closed
+114,1026,Billing,2026-11-05 21:00:00,agent reply
+1739,1382,Billing,2026-10-17 17:00:00,opened
+1616,1353,Account access,2026-10-06 13:00:00,opened
+1533,1335,Account access,2026-10-27 10:01:00,customer message
+1116,1248,Account access,2026-10-24 11:00:00,reopened
+1686,1368,Account access,2026-11-21 18:00:00,agent reply
+1360,1297,Billing,2026-11-24 08:01:00,customer message
+131,1030,Technical support,2026-10-19 23:00:00,closed
+1073,1239,Technical support,2026-10-25 19:00:00,closed
+558,1126,Technical support,2026-11-23 22:00:00,closed
+1767,1389,Billing,2026-10-19 15:00:00,opened
+687,1154,Account access,2026-11-19 12:00:00,reopened
+1780,1392,Billing,2026-11-29 16:01:00,customer message
+1443,1315,Account access,2026-11-19 09:01:00,customer message
+1313,1287,Technical support,2026-11-24 15:01:00,customer message
+1324,1289,Technical support,2026-10-24 01:00:00,reopened
+1256,1277,Billing,2026-10-15 17:00:00,opened
+1801,1397,Billing,2026-11-10 16:00:00,opened
+531,1122,Account access,2026-10-29 18:00:00,reopened
+1060,1236,Technical support,2026-11-11 13:00:00,agent reply
+1072,1239,Technical support,2026-10-24 09:00:00,agent reply
+711,1159,Technical support,2026-10-24 08:00:00,opened
+1017,1227,Technical support,2026-11-29 18:00:00,agent reply
+336,1076,Technical support,2026-11-14 09:00:00,closed
+24,1005,Billing,2026-10-23 22:00:00,closed
+1051,1235,Billing,2026-10-26 13:01:00,customer message
+1715,1375,Technical support,2026-10-20 17:00:00,closed
+245,1057,Account access,2026-11-09 09:00:00,opened
+360,1081,Technical support,2026-11-13 09:00:00,closed
+634,1142,Account access,2026-11-19 10:00:00,closed
+113,1026,Billing,2026-11-05 09:01:00,customer message
+929,1206,Account access,2026-10-12 09:00:00,opened
+1539,1336,Billing,2026-10-26 13:00:00,closed
+890,1197,Account access,2026-11-09 17:01:00,customer message
+177,1041,Account access,2026-10-10 00:00:00,closed
+501,1115,Account access,2026-11-26 09:00:00,opened
+119,1027,Technical support,2026-10-22 11:00:00,closed
+1915,1419,Technical support,2026-10-19 06:00:00,closed
+1792,1395,Account access,2026-11-09 14:00:00,closed
+636,1143,Technical support,2026-11-14 11:01:00,customer message
+136,1031,Account access,2026-11-18 21:00:00,reopened
+801,1177,Account access,2026-10-14 07:00:00,agent reply
+670,1150,Billing,2026-11-12 12:00:00,closed
+1504,1328,Technical support,2026-11-19 00:00:00,reopened
+319,1074,Account access,2026-11-25 10:00:00,agent reply
+417,1094,Billing,2026-11-27 18:00:00,agent reply
+1048,1234,Billing,2026-10-06 23:00:00,agent reply
+1887,1415,Billing,2026-11-06 19:00:00,closed
+635,1143,Technical support,2026-11-14 11:00:00,opened
+172,1040,Account access,2026-10-13 19:00:00,agent reply
+569,1129,Account access,2026-11-05 10:00:00,agent reply
+313,1073,Billing,2026-10-21 09:00:00,opened
+1386,1304,Account access,2026-10-24 17:00:00,opened
+1099,1244,Account access,2026-10-08 04:00:00,closed
+1257,1277,Billing,2026-10-15 17:01:00,customer message
+824,1181,Billing,2026-10-15 15:01:00,customer message
+868,1192,Billing,2026-10-27 04:00:00,closed
+851,1188,Account access,2026-10-24 08:00:00,opened
+1027,1229,Billing,2026-10-22 22:01:00,customer message
+587,1133,Account access,2026-11-10 15:00:00,opened
+1597,1348,Billing,2026-10-07 08:01:00,customer message
+1651,1359,Technical support,2026-11-05 23:00:00,closed
+1341,1293,Account access,2026-10-06 09:01:00,customer message
+82,1019,Billing,2026-11-22 09:00:00,opened
+442,1100,Technical support,2026-10-31 10:00:00,closed
+537,1123,Technical support,2026-10-21 06:00:00,agent reply
+29,1006,Account access,2026-10-21 13:00:00,reopened
+139,1031,Account access,2026-11-19 18:00:00,closed
+1917,1420,Account access,2026-10-26 08:01:00,customer message
+150,1035,Billing,2026-11-05 16:00:00,opened
+965,1215,Billing,2026-11-14 02:00:00,agent reply
+1453,1317,Technical support,2026-11-21 07:00:00,closed
+1480,1323,Technical support,2026-11-23 23:00:00,agent reply
+749,1167,Billing,2026-10-26 06:00:00,agent reply
+862,1190,Technical support,2026-11-26 15:00:00,closed
+1165,1258,Billing,2026-11-28 17:01:00,customer message
+793,1176,Billing,2026-11-02 13:00:00,agent reply
+1233,1272,Technical support,2026-11-25 07:00:00,closed
+1746,1383,Account access,2026-10-11 00:00:00,closed
+1685,1368,Account access,2026-11-21 11:01:00,customer message
+1918,1420,Account access,2026-10-26 15:00:00,agent reply
+1847,1406,Technical support,2026-10-08 12:00:00,closed
+1231,1272,Technical support,2026-11-23 10:01:00,customer message
+1857,1408,Billing,2026-11-23 01:01:00,customer message
+1897,1416,Account access,2026-11-13 05:01:00,customer message
+231,1054,Technical support,2026-10-10 04:00:00,agent reply
+791,1176,Billing,2026-11-02 12:00:00,opened
+1287,1281,Account access,2026-10-21 12:00:00,closed
+491,1112,Billing,2026-11-14 19:00:00,agent reply
+112,1026,Billing,2026-11-05 09:00:00,opened
+1571,1343,Account access,2026-10-15 02:00:00,closed
+803,1178,Technical support,2026-11-10 10:00:00,opened
+387,1087,Billing,2026-10-20 07:00:00,agent reply
+1044,1233,Technical support,2026-10-14 17:00:00,agent reply
+1061,1236,Technical support,2026-11-12 05:00:00,closed
+421,1095,Billing,2026-10-09 03:00:00,agent reply
+618,1140,Billing,2026-11-19 04:00:00,closed
+55,1013,Billing,2026-11-20 10:00:00,opened
+584,1132,Technical support,2026-10-23 10:01:00,customer message
+1134,1251,Technical support,2026-11-28 18:00:00,agent reply
+1584,1345,Technical support,2026-11-22 12:00:00,opened
+173,1040,Account access,2026-10-15 01:00:00,closed
+1628,1355,Technical support,2026-11-20 17:00:00,reopened
+508,1116,Account access,2026-11-28 12:00:00,closed
+1204,1266,Technical support,2026-10-24 19:00:00,agent reply
+1414,1310,Account access,2026-10-28 15:00:00,opened
+497,1114,Billing,2026-10-28 16:00:00,opened
+1212,1268,Billing,2026-11-28 03:00:00,agent reply
+1405,1308,Account access,2026-11-17 18:00:00,closed
+253,1058,Account access,2026-10-14 12:00:00,opened
+1802,1397,Billing,2026-11-10 16:01:00,customer message
+206,1048,Billing,2026-11-28 09:00:00,opened
+178,1042,Billing,2026-11-08 09:00:00,opened
+445,1101,Billing,2026-11-09 09:00:00,agent reply
+907,1200,Account access,2026-10-14 03:00:00,agent reply
+844,1186,Billing,2026-10-23 17:01:00,customer message
+311,1072,Billing,2026-10-06 18:00:00,agent reply
+437,1099,Billing,2026-11-06 01:00:00,agent reply
+720,1160,Technical support,2026-10-12 10:01:00,customer message
+1665,1363,Account access,2026-10-20 16:01:00,customer message
+1511,1329,Technical support,2026-10-09 20:00:00,closed
+18,1004,Technical support,2026-11-19 16:01:00,customer message
+1576,1344,Billing,2026-11-09 13:00:00,opened
+1087,1241,Billing,2026-11-29 17:01:00,customer message
+141,1032,Billing,2026-10-26 17:01:00,customer message
+293,1067,Billing,2026-10-07 03:00:00,agent reply
+273,1063,Billing,2026-11-09 08:00:00,agent reply
+784,1175,Technical support,2026-10-20 12:01:00,customer message
+281,1064,Account access,2026-10-24 20:00:00,agent reply
+1816,1400,Billing,2026-11-09 04:00:00,closed
+753,1168,Account access,2026-11-23 19:00:00,agent reply
+1799,1396,Technical support,2026-10-15 14:00:00,agent reply
+737,1164,Account access,2026-11-06 18:00:00,agent reply
+813,1179,Billing,2026-11-19 09:00:00,agent reply
+183,1043,Billing,2026-11-04 14:01:00,customer message
+785,1175,Technical support,2026-10-20 20:00:00,agent reply
+469,1107,Technical support,2026-10-06 18:00:00,agent reply
+146,1033,Billing,2026-10-05 16:00:00,agent reply
+979,1219,Technical support,2026-11-09 13:00:00,opened
+1264,1278,Billing,2026-11-09 16:00:00,opened
+865,1192,Billing,2026-10-26 15:00:00,opened
+247,1057,Account access,2026-11-09 14:00:00,agent reply
+1277,1280,Account access,2026-10-19 13:01:00,customer message
+17,1004,Technical support,2026-11-19 16:00:00,opened
+1558,1341,Billing,2026-10-21 05:00:00,agent reply
+912,1201,Technical support,2026-11-21 09:00:00,closed
+1064,1237,Account access,2026-10-23 06:00:00,agent reply
+464,1106,Technical support,2026-10-09 08:01:00,customer message
+1216,1269,Account access,2026-10-06 18:00:00,agent reply
+1323,1289,Technical support,2026-10-22 00:00:00,closed
+160,1037,Billing,2026-10-17 23:00:00,agent reply
+977,1218,Billing,2026-10-14 19:00:00,agent reply
+438,1099,Billing,2026-11-07 20:00:00,closed
+3,1001,Billing,2026-11-14 17:00:00,agent reply
+195,1046,Technical support,2026-10-08 16:01:00,customer message
+187,1044,Account access,2026-10-29 15:01:00,customer message
+1289,1281,Account access,2026-10-22 04:01:00,customer message
+480,1110,Billing,2026-11-23 12:01:00,customer message
+1441,1314,Billing,2026-11-05 19:00:00,closed
+812,1179,Billing,2026-11-17 15:01:00,customer message
+107,1024,Technical support,2026-10-13 20:00:00,closed
+339,1077,Technical support,2026-10-25 19:00:00,agent reply
+762,1170,Technical support,2026-10-14 11:00:00,closed
+1756,1386,Technical support,2026-10-21 13:01:00,customer message
+513,1118,Technical support,2026-11-26 17:00:00,opened
+1745,1383,Account access,2026-10-10 15:00:00,agent reply
+1869,1411,Technical support,2026-11-16 11:01:00,customer message
+562,1127,Account access,2026-10-26 14:00:00,closed
+326,1075,Technical support,2026-10-07 14:01:00,customer message
+619,1140,Billing,2026-11-20 04:00:00,reopened
+271,1063,Billing,2026-11-08 13:00:00,opened
+415,1094,Billing,2026-11-23 13:00:00,reopened
+1609,1351,Technical support,2026-11-13 12:01:00,customer message
+2,1001,Billing,2026-11-14 08:01:00,customer message
+935,1207,Billing,2026-10-06 21:00:00,agent reply
+1370,1299,Technical support,2026-10-09 06:00:00,closed
+324,1074,Account access,2026-11-29 08:00:00,closed
+255,1058,Account access,2026-10-15 08:00:00,agent reply
+34,1007,Billing,2026-10-21 15:01:00,customer message
+942,1209,Billing,2026-11-29 13:01:00,customer message
+204,1047,Technical support,2026-10-13 21:00:00,agent reply
+95,1021,Billing,2026-11-10 21:00:00,closed
+1645,1358,Account access,2026-10-14 11:01:00,customer message
+704,1158,Account access,2026-10-13 15:01:00,customer message
+994,1222,Account access,2026-10-21 06:00:00,closed
+1160,1257,Billing,2026-10-07 13:00:00,opened
+268,1062,Billing,2026-11-09 09:01:00,customer message
+1184,1263,Account access,2026-10-24 01:00:00,agent reply
+1121,1249,Account access,2026-10-19 10:01:00,customer message
+1023,1229,Billing,2026-10-19 13:01:00,customer message
+581,1131,Technical support,2026-10-08 13:00:00,agent reply
+662,1148,Account access,2026-11-13 02:00:00,closed
+1697,1371,Technical support,2026-10-19 11:01:00,customer message
+454,1103,Account access,2026-10-23 02:00:00,closed
+434,1098,Technical support,2026-11-26 18:00:00,closed
+1487,1325,Billing,2026-11-24 02:00:00,closed
+447,1102,Technical support,2026-10-10 14:00:00,opened
+815,1179,Billing,2026-11-21 12:00:00,reopened
+1598,1348,Billing,2026-10-07 13:00:00,agent reply
+1694,1370,Billing,2026-11-11 13:00:00,agent reply
+734,1163,Billing,2026-10-15 00:00:00,closed
+939,1208,Billing,2026-10-18 23:00:00,agent reply
+1306,1285,Technical support,2026-11-21 06:00:00,agent reply
+6,1002,Billing,2026-11-21 16:01:00,customer message
+1192,1264,Technical support,2026-11-28 14:00:00,agent reply
+671,1151,Billing,2026-10-22 17:00:00,opened
+1873,1412,Technical support,2026-11-09 10:01:00,customer message
+932,1206,Account access,2026-10-14 10:00:00,closed
+756,1169,Account access,2026-11-25 14:01:00,customer message
+570,1129,Account access,2026-11-07 01:00:00,closed
+1056,1236,Technical support,2026-11-10 11:00:00,agent reply
+826,1181,Billing,2026-10-17 17:00:00,closed
+1721,1377,Account access,2026-11-29 08:01:00,customer message
+1613,1352,Technical support,2026-11-06 15:01:00,customer message
+155,1036,Technical support,2026-11-10 15:01:00,customer message
+926,1205,Account access,2026-11-15 08:01:00,customer message
+1771,1390,Account access,2026-11-12 14:00:00,opened
+849,1187,Account access,2026-11-13 14:00:00,agent reply
+1286,1281,Account access,2026-10-20 21:00:00,agent reply
+1699,1371,Technical support,2026-10-19 20:00:00,closed
+1350,1294,Billing,2026-11-18 00:00:00,agent reply
+1478,1323,Technical support,2026-11-23 17:00:00,opened
+292,1067,Billing,2026-10-06 13:01:00,customer message
+1842,1405,Billing,2026-11-01 13:00:00,agent reply
+1637,1357,Billing,2026-10-20 17:01:00,customer message
+1364,1298,Technical support,2026-10-07 11:01:00,customer message
+660,1148,Account access,2026-11-12 08:01:00,customer message
+300,1068,Billing,2026-11-29 13:01:00,customer message
+512,1117,Account access,2026-11-17 18:00:00,closed
+656,1147,Billing,2026-11-02 17:01:00,customer message
+260,1059,Technical support,2026-10-20 13:00:00,closed
+568,1129,Account access,2026-11-04 17:01:00,customer message
+1343,1293,Account access,2026-10-07 13:00:00,closed
+1919,1420,Account access,2026-10-27 04:00:00,closed
+1674,1365,Technical support,2026-11-09 22:00:00,agent reply
+1849,1407,Billing,2026-10-09 17:01:00,customer message
+1054,1236,Technical support,2026-11-10 09:00:00,opened
+1890,1415,Billing,2026-11-09 14:00:00,agent reply
+1623,1354,Technical support,2026-11-26 11:00:00,closed
+593,1134,Account access,2026-10-08 19:00:00,agent reply
+600,1136,Billing,2026-10-24 11:01:00,customer message
+663,1149,Technical support,2026-11-27 17:00:00,opened
+1384,1303,Billing,2026-11-26 16:01:00,customer message
+1104,1246,Billing,2026-10-23 14:00:00,opened
+1463,1320,Billing,2026-10-10 12:01:00,customer message
+576,1131,Technical support,2026-10-05 16:01:00,customer message
+1091,1242,Billing,2026-10-19 06:00:00,closed
+1352,1295,Technical support,2026-11-27 15:00:00,opened
+1168,1259,Technical support,2026-11-25 22:00:00,agent reply
+122,1028,Technical support,2026-10-09 15:00:00,agent reply
+1345,1294,Billing,2026-11-14 17:01:00,customer message
+1532,1335,Account access,2026-10-27 10:00:00,opened
+1614,1352,Technical support,2026-11-07 10:00:00,agent reply
+1262,1277,Billing,2026-10-20 08:00:00,agent reply
+340,1077,Technical support,2026-10-27 04:00:00,closed
+877,1194,Technical support,2026-10-21 09:00:00,opened
+1296,1283,Technical support,2026-11-04 10:00:00,opened
+1250,1275,Account access,2026-11-25 23:00:00,agent reply
+719,1160,Technical support,2026-10-12 10:00:00,opened
+1205,1266,Technical support,2026-10-26 10:00:00,closed
+1622,1354,Technical support,2026-11-25 04:00:00,agent reply
+486,1111,Technical support,2026-10-30 11:01:00,customer message
+241,1056,Account access,2026-11-19 17:00:00,opened
+900,1198,Account access,2026-11-15 17:00:00,closed
+1734,1380,Account access,2026-10-14 19:00:00,closed
+1529,1334,Billing,2026-11-12 13:01:00,customer message
+539,1124,Account access,2026-11-18 15:00:00,opened
+922,1204,Account access,2026-10-20 09:01:00,customer message
+1389,1304,Account access,2026-10-25 18:00:00,closed
+1450,1317,Technical support,2026-11-19 10:00:00,opened
+507,1116,Account access,2026-11-28 00:00:00,agent reply
+1874,1412,Technical support,2026-11-10 00:00:00,agent reply
+1736,1381,Billing,2026-10-16 13:01:00,customer message
+871,1193,Technical support,2026-10-20 08:00:00,agent reply
+780,1174,Account access,2026-10-29 15:01:00,customer message
+1119,1248,Account access,2026-10-26 01:00:00,closed
+904,1199,Account access,2026-10-25 05:00:00,closed
+86,1019,Billing,2026-11-28 07:00:00,reopened
+1153,1256,Technical support,2026-10-22 08:01:00,customer message
+752,1168,Account access,2026-11-23 08:01:00,customer message
+1848,1407,Billing,2026-10-09 17:00:00,opened
+1755,1386,Technical support,2026-10-21 13:00:00,opened
+1752,1385,Account access,2026-10-22 12:01:00,customer message
+1173,1260,Billing,2026-10-15 17:00:00,closed
+232,1054,Technical support,2026-10-10 21:00:00,closed
+1435,1313,Account access,2026-11-19 11:01:00,customer message
+1126,1250,Technical support,2026-11-07 23:00:00,agent reply
+1015,1227,Technical support,2026-11-29 08:00:00,opened
+1851,1407,Billing,2026-10-11 00:00:00,closed
+937,1208,Billing,2026-10-18 16:00:00,opened
+856,1189,Account access,2026-10-10 13:01:00,customer message
+1711,1374,Account access,2026-10-23 20:00:00,closed
+1102,1245,Account access,2026-11-11 06:00:00,agent reply
+461,1105,Billing,2026-11-04 18:00:00,agent reply
+1914,1419,Technical support,2026-10-17 23:00:00,agent reply
+67,1015,Technical support,2026-11-10 13:01:00,customer message
+599,1136,Billing,2026-10-24 11:00:00,opened
+452,1103,Account access,2026-10-21 13:01:00,customer message
+64,1014,Billing,2026-11-28 15:00:00,agent reply
+1883,1414,Billing,2026-11-01 13:00:00,closed
+1858,1408,Billing,2026-11-25 08:00:00,agent reply
+1693,1370,Billing,2026-11-11 11:01:00,customer message
+299,1068,Billing,2026-11-29 13:00:00,reopened
+910,1201,Technical support,2026-11-18 14:01:00,customer message
+1770,1389,Billing,2026-10-21 02:00:00,closed
+1008,1226,Technical support,2026-11-11 16:01:00,customer message
+1617,1353,Account access,2026-10-06 13:01:00,customer message
+1014,1226,Technical support,2026-11-17 19:00:00,closed
+1338,1292,Account access,2026-10-29 21:00:00,agent reply
+1560,1341,Billing,2026-10-24 04:00:00,reopened
+1151,1255,Billing,2026-11-04 23:00:00,closed
+1805,1398,Billing,2026-11-20 14:00:00,opened
+400,1091,Technical support,2026-11-27 12:01:00,customer message
+280,1064,Account access,2026-10-24 08:01:00,customer message
+993,1222,Account access,2026-10-20 04:00:00,agent reply
+1861,1409,Technical support,2026-10-13 12:01:00,customer message
+736,1164,Account access,2026-11-06 08:01:00,customer message
+1794,1396,Technical support,2026-10-10 15:01:00,customer message
+1269,1278,Billing,2026-11-11 15:01:00,customer message
+924,1204,Account access,2026-10-22 08:00:00,closed
+1827,1403,Billing,2026-10-28 04:00:00,agent reply
+1733,1380,Account access,2026-10-13 01:00:00,agent reply
+288,1066,Billing,2026-11-21 11:01:00,customer message
+592,1134,Account access,2026-10-08 15:01:00,customer message
+1467,1321,Account access,2026-11-07 14:01:00,customer message
+342,1078,Account access,2026-10-31 14:01:00,customer message
+1729,1379,Billing,2026-11-06 07:00:00,agent reply
+355,1080,Billing,2026-11-09 22:00:00,agent reply
+1782,1393,Technical support,2026-10-09 09:01:00,customer message
+1591,1346,Billing,2026-10-15 00:00:00,closed
+1101,1245,Account access,2026-11-10 17:01:00,customer message
+1302,1284,Billing,2026-10-10 19:00:00,agent reply
+997,1223,Account access,2026-10-12 01:00:00,agent reply
+1769,1389,Billing,2026-10-19 20:00:00,agent reply
+1751,1385,Account access,2026-10-22 12:00:00,opened
+786,1175,Technical support,2026-10-22 20:00:00,closed
+1178,1262,Technical support,2026-11-02 16:00:00,opened
+283,1065,Billing,2026-11-16 13:00:00,opened
+1222,1270,Account access,2026-11-25 21:00:00,reopened
+1595,1347,Billing,2026-10-30 16:00:00,closed
+1462,1320,Billing,2026-10-10 12:00:00,opened
+1047,1234,Billing,2026-10-06 16:01:00,customer message
+290,1066,Billing,2026-11-23 19:00:00,closed
+1421,1310,Account access,2026-11-03 03:00:00,closed
+1886,1415,Billing,2026-11-04 21:00:00,agent reply
+375,1084,Billing,2026-10-14 16:00:00,agent reply
+240,1055,Account access,2026-10-21 23:00:00,closed
+626,1141,Account access,2026-11-02 04:00:00,closed
+489,1112,Billing,2026-11-14 09:00:00,opened
+242,1056,Account access,2026-11-19 17:01:00,customer message
+1464,1320,Billing,2026-10-11 01:00:00,agent reply
+275,1063,Billing,2026-11-11 16:00:00,reopened
+1377,1301,Technical support,2026-11-06 03:00:00,agent reply
+1811,1399,Billing,2026-11-11 22:00:00,agent reply
+1209,1267,Account access,2026-10-12 23:00:00,closed
+1259,1277,Billing,2026-10-16 15:00:00,closed
+610,1138,Account access,2026-11-04 03:00:00,closed
+1446,1316,Technical support,2026-10-09 16:00:00,opened
+1380,1302,Technical support,2026-10-10 14:01:00,customer message
+354,1080,Billing,2026-11-09 12:01:00,customer message
+1265,1278,Billing,2026-11-09 16:01:00,customer message
+1471,1321,Account access,2026-11-10 10:01:00,customer message
+721,1160,Technical support,2026-10-13 02:00:00,agent reply
+713,1159,Technical support,2026-10-25 02:00:00,agent reply
+1470,1321,Account access,2026-11-10 10:00:00,reopened
+1824,1402,Account access,2026-10-30 12:00:00,closed
+804,1178,Technical support,2026-11-10 10:01:00,customer message
+1252,1276,Account access,2026-11-02 12:00:00,opened
+796,1177,Account access,2026-10-08 13:01:00,customer message
+1720,1377,Account access,2026-11-29 08:00:00,opened
+642,1144,Billing,2026-11-15 22:00:00,closed
+1309,1286,Account access,2026-10-20 09:01:00,customer message
+1081,1240,Billing,2026-10-11 14:00:00,closed
+1003,1225,Account access,2026-10-10 09:00:00,opened
+1374,1300,Account access,2026-11-03 02:00:00,closed
+538,1123,Technical support,2026-10-22 18:00:00,closed
+1760,1387,Account access,2026-11-03 10:01:00,customer message
+962,1214,Technical support,2026-11-08 09:00:00,closed
+404,1092,Account access,2026-10-22 09:01:00,customer message
+1641,1357,Billing,2026-10-23 06:01:00,customer message
+750,1167,Billing,2026-10-27 07:00:00,closed
+383,1086,Billing,2026-10-30 11:00:00,agent reply
+1590,1346,Billing,2026-10-14 02:00:00,agent reply
+209,1049,Billing,2026-10-30 17:00:00,opened
+1183,1263,Account access,2026-10-23 14:01:00,customer message
+129,1030,Technical support,2026-10-18 11:01:00,customer message
+1442,1315,Account access,2026-11-19 09:00:00,opened
+571,1130,Billing,2026-10-11 12:00:00,opened
+422,1095,Billing,2026-10-10 17:00:00,closed
+440,1100,Technical support,2026-10-30 10:01:00,customer message
+1444,1315,Account access,2026-11-19 20:00:00,agent reply
+10,1002,Billing,2026-11-25 00:01:00,customer message
+1809,1399,Billing,2026-11-11 08:00:00,opened
+880,1194,Technical support,2026-10-23 00:00:00,closed
+1632,1356,Technical support,2026-11-07 17:00:00,opened
+921,1204,Account access,2026-10-20 09:00:00,opened
+405,1092,Account access,2026-10-22 19:00:00,agent reply
+1785,1394,Technical support,2026-10-17 16:00:00,opened
+60,1013,Billing,2026-11-26 06:01:00,customer message
+1671,1364,Account access,2026-10-26 00:00:00,closed
+886,1196,Technical support,2026-10-11 11:01:00,customer message
+1583,1344,Billing,2026-11-15 19:00:00,closed
+1312,1287,Technical support,2026-11-24 15:00:00,opened
+382,1086,Billing,2026-10-30 10:01:00,customer message
+378,1085,Billing,2026-11-23 15:01:00,customer message
+1290,1281,Account access,2026-10-23 02:00:00,agent reply
+830,1182,Technical support,2026-11-02 23:00:00,closed
+475,1109,Billing,2026-10-28 17:00:00,opened
+947,1211,Billing,2026-10-13 13:00:00,opened
+874,1193,Technical support,2026-10-23 14:01:00,customer message
+1147,1254,Technical support,2026-11-12 21:00:00,closed
+678,1152,Account access,2026-10-12 01:00:00,closed
+328,1075,Technical support,2026-10-09 01:00:00,closed
+1131,1251,Technical support,2026-11-27 01:00:00,closed
+358,1081,Technical support,2026-11-11 13:01:00,customer message
+1057,1236,Technical support,2026-11-10 21:00:00,closed
+500,1114,Billing,2026-10-29 04:00:00,closed
+337,1077,Technical support,2026-10-25 09:00:00,opened
+1808,1398,Billing,2026-11-22 23:00:00,closed
+1586,1345,Technical support,2026-11-23 08:00:00,agent reply
+1328,1290,Account access,2026-11-10 10:00:00,opened
+1534,1335,Account access,2026-10-27 22:00:00,agent reply
+47,1011,Account access,2026-11-27 10:00:00,opened
+236,1054,Technical support,2026-10-13 18:00:00,closed
+1456,1318,Billing,2026-10-18 03:00:00,agent reply
+92,1021,Billing,2026-11-09 09:00:00,opened
+1879,1413,Technical support,2026-10-29 04:00:00,closed
+138,1031,Account access,2026-11-19 02:00:00,agent reply
+1650,1359,Technical support,2026-11-04 13:00:00,agent reply
+927,1205,Account access,2026-11-15 21:00:00,agent reply
+1427,1311,Technical support,2026-10-27 07:01:00,customer message
+1479,1323,Technical support,2026-11-23 17:01:00,customer message
+1621,1354,Technical support,2026-11-24 08:01:00,customer message
+200,1047,Technical support,2026-10-09 08:00:00,agent reply
+976,1218,Billing,2026-10-14 10:01:00,customer message
+1536,1336,Billing,2026-10-25 15:00:00,opened
+1425,1311,Technical support,2026-10-26 04:00:00,closed
+1705,1373,Account access,2026-10-15 15:01:00,customer message
+424,1096,Technical support,2026-10-06 14:01:00,customer message
+933,1207,Billing,2026-10-06 13:00:00,opened
+703,1158,Account access,2026-10-13 15:00:00,opened
+639,1144,Billing,2026-11-15 12:00:00,opened
+714,1159,Technical support,2026-10-26 05:00:00,closed
+291,1067,Billing,2026-10-06 13:00:00,opened
+1496,1327,Technical support,2026-11-16 19:00:00,reopened
+238,1055,Account access,2026-10-20 12:01:00,customer message
+1764,1388,Account access,2026-11-19 09:01:00,customer message
+852,1188,Account access,2026-10-24 08:01:00,customer message
+606,1137,Technical support,2026-11-14 11:00:00,closed
+215,1050,Billing,2026-11-14 09:00:00,agent reply
+989,1221,Technical support,2026-10-12 23:00:00,agent reply
+51,1012,Technical support,2026-10-22 09:00:00,opened
+707,1158,Account access,2026-10-16 01:00:00,reopened
+309,1072,Billing,2026-10-06 12:00:00,opened
+1025,1229,Billing,2026-10-21 07:00:00,closed
+1415,1310,Account access,2026-10-28 15:01:00,customer message
+1206,1267,Account access,2026-10-10 16:00:00,opened
+1392,1305,Account access,2026-10-27 20:00:00,agent reply
+949,1211,Billing,2026-10-13 21:00:00,agent reply
+802,1177,Account access,2026-10-14 23:00:00,closed
+767,1172,Technical support,2026-10-31 10:00:00,opened
+913,1202,Technical support,2026-10-31 09:00:00,opened
+453,1103,Account access,2026-10-21 20:00:00,agent reply
+1179,1262,Technical support,2026-11-02 16:01:00,customer message
+1409,1309,Account access,2026-11-17 15:00:00,closed
+1189,1264,Technical support,2026-11-25 14:00:00,closed
+1143,1253,Technical support,2026-11-25 04:00:00,closed
+1063,1237,Account access,2026-10-22 14:01:00,customer message
+1530,1334,Billing,2026-11-13 00:00:00,agent reply
+1046,1234,Billing,2026-10-06 16:00:00,opened
+455,1104,Account access,2026-11-22 12:00:00,opened
+530,1122,Account access,2026-10-28 14:00:00,closed
+202,1047,Technical support,2026-10-13 15:00:00,reopened
+22,1005,Billing,2026-10-22 10:01:00,customer message
+217,1051,Billing,2026-10-21 13:00:00,opened
+1663,1362,Technical support,2026-11-25 15:00:00,closed
+1806,1398,Billing,2026-11-20 14:01:00,customer message
+1542,1337,Billing,2026-10-14 18:00:00,agent reply
+819,1180,Technical support,2026-10-21 08:00:00,opened
+1325,1289,Technical support,2026-10-24 01:01:00,customer message
+1388,1304,Account access,2026-10-25 07:00:00,agent reply
+1322,1289,Technical support,2026-10-20 20:00:00,agent reply
+1154,1256,Technical support,2026-10-22 20:00:00,agent reply
+91,1020,Account access,2026-10-31 18:00:00,closed
+1255,1276,Account access,2026-11-04 10:00:00,closed
+1326,1289,Technical support,2026-10-24 17:00:00,agent reply
+341,1078,Account access,2026-10-31 14:00:00,opened
+728,1162,Billing,2026-11-09 14:01:00,customer message
+1362,1297,Billing,2026-11-27 20:00:00,closed
+1347,1294,Billing,2026-11-15 13:00:00,closed
+509,1117,Account access,2026-11-15 17:00:00,opened
+1786,1394,Technical support,2026-10-17 16:01:00,customer message
+224,1052,Technical support,2026-11-18 00:00:00,closed
+175,1041,Account access,2026-10-09 16:01:00,customer message
+1875,1412,Technical support,2026-11-11 12:00:00,closed
+1679,1366,Account access,2026-11-09 12:00:00,closed
+1100,1245,Account access,2026-11-10 17:00:00,opened
+1437,1313,Account access,2026-11-21 02:00:00,closed
+737,1164,Account access,2026-11-06 18:00:00,agent reply
+76,1017,Technical support,2026-11-10 07:00:00,agent reply
+1114,1248,Account access,2026-10-21 06:00:00,agent reply
+857,1189,Account access,2026-10-11 03:00:00,agent reply
+1417,1310,Account access,2026-10-30 07:00:00,closed
+1038,1232,Account access,2026-11-18 13:00:00,opened
+1095,1243,Technical support,2026-11-10 18:00:00,closed
+821,1180,Technical support,2026-10-21 23:00:00,agent reply
+1193,1264,Technical support,2026-11-29 06:00:00,closed
+1654,1360,Technical support,2026-10-26 08:00:00,agent reply
+417,1094,Billing,2026-11-27 18:00:00,agent reply
+1731,1380,Account access,2026-10-12 10:00:00,opened
+152,1035,Billing,2026-11-05 21:00:00,agent reply
+1866,1410,Technical support,2026-11-10 21:00:00,agent reply
+867,1192,Billing,2026-10-26 18:00:00,agent reply
+1465,1320,Billing,2026-10-12 23:00:00,closed
+1749,1384,Billing,2026-10-21 01:00:00,agent reply
+1349,1294,Billing,2026-11-17 12:01:00,customer message
+518,1119,Billing,2026-11-27 12:01:00,customer message
+496,1113,Technical support,2026-10-14 07:00:00,closed
+621,1140,Billing,2026-11-22 04:00:00,agent reply
+1298,1283,Technical support,2026-11-05 02:00:00,agent reply
+286,1065,Billing,2026-11-21 15:00:00,closed
+1023,1229,Billing,2026-10-19 13:01:00,customer message
+1379,1302,Technical support,2026-10-10 14:00:00,opened
+838,1184,Account access,2026-11-12 08:00:00,closed
+142,1032,Billing,2026-10-27 11:00:00,agent reply
+1419,1310,Account access,2026-11-01 09:01:00,customer message
+1649,1359,Technical support,2026-11-04 08:01:00,customer message
+898,1198,Account access,2026-11-15 09:01:00,customer message
+430,1097,Account access,2026-10-27 08:00:00,closed
+1451,1317,Technical support,2026-11-19 10:01:00,customer message
+946,1210,Account access,2026-11-10 09:00:00,closed
+1490,1326,Billing,2026-10-22 01:00:00,agent reply
+56,1013,Billing,2026-11-20 10:01:00,customer message
+1127,1250,Technical support,2026-11-08 22:00:00,closed
+1573,1343,Account access,2026-10-15 12:01:00,customer message
+1397,1306,Technical support,2026-10-24 06:00:00,closed
+369,1083,Billing,2026-10-26 11:00:00,opened
+1118,1248,Account access,2026-10-25 09:00:00,agent reply
+1213,1268,Billing,2026-11-29 21:00:00,closed
+410,1093,Technical support,2026-10-26 00:00:00,closed
+1814,1400,Billing,2026-11-08 09:01:00,customer message
+234,1054,Technical support,2026-10-12 21:01:00,customer message
+748,1167,Billing,2026-10-25 11:01:00,customer message
+805,1178,Technical support,2026-11-10 16:00:00,agent reply
+1610,1351,Technical support,2026-11-14 07:00:00,agent reply
+1834,1404,Billing,2026-11-24 16:01:00,customer message
+771,1173,Account access,2026-10-21 17:00:00,opened
+668,1150,Billing,2026-11-10 10:01:00,customer message
+497,1114,Billing,2026-10-28 16:00:00,opened
+1602,1349,Technical support,2026-11-04 20:00:00,agent reply
+1180,1262,Technical support,2026-11-03 12:00:00,agent reply
+1006,1225,Account access,2026-10-11 06:00:00,closed
+1297,1283,Technical support,2026-11-04 10:01:00,customer message
+1656,1361,Account access,2026-10-16 16:00:00,opened
+1506,1328,Technical support,2026-11-19 06:00:00,agent reply
+597,1135,Technical support,2026-10-09 13:00:00,agent reply
+654,1146,Technical support,2026-10-26 08:00:00,closed
+1841,1405,Billing,2026-11-01 05:01:00,customer message
+364,1082,Technical support,2026-10-20 16:00:00,closed
+644,1144,Billing,2026-11-17 17:01:00,customer message
+982,1219,Technical support,2026-11-11 17:00:00,closed
+412,1094,Billing,2026-11-18 11:01:00,customer message
+1424,1311,Technical support,2026-10-25 20:00:00,agent reply
+1236,1272,Technical support,2026-11-28 02:00:00,agent reply
+657,1147,Billing,2026-11-02 19:00:00,agent reply
+616,1140,Billing,2026-11-16 10:01:00,customer message
+279,1064,Account access,2026-10-24 08:00:00,opened
+1218,1270,Account access,2026-11-23 11:00:00,opened
+1334,1291,Technical support,2026-10-10 09:00:00,agent reply
+1906,1417,Account access,2026-10-21 08:00:00,agent reply
+686,1154,Account access,2026-11-18 00:00:00,closed
+902,1199,Account access,2026-10-24 09:01:00,customer message
+675,1152,Account access,2026-10-10 13:00:00,opened
+1647,1358,Account access,2026-10-16 10:00:00,closed
+1753,1385,Account access,2026-10-23 07:00:00,agent reply
+1271,1278,Billing,2026-11-13 01:00:00,closed
+681,1153,Billing,2026-10-12 03:00:00,agent reply
+811,1179,Billing,2026-11-17 15:00:00,opened
+1545,1338,Billing,2026-10-31 10:01:00,customer message
+624,1141,Account access,2026-10-31 17:01:00,customer message
+278,1063,Billing,2026-11-12 11:00:00,closed
+1902,1417,Account access,2026-10-19 00:00:00,agent reply
+938,1208,Billing,2026-10-18 16:01:00,customer message
+401,1091,Technical support,2026-11-28 05:00:00,agent reply
+1442,1315,Account access,2026-11-19 09:00:00,opened
+1217,1269,Account access,2026-10-07 08:00:00,closed
+1016,1227,Technical support,2026-11-29 08:01:00,customer message
+1281,1280,Account access,2026-10-23 13:01:00,customer message
+1477,1322,Account access,2026-11-03 13:00:00,closed
+506,1116,Account access,2026-11-27 10:01:00,customer message
+516,1118,Technical support,2026-11-27 23:00:00,closed
+740,1165,Technical support,2026-11-11 15:01:00,customer message
+1817,1401,Billing,2026-10-16 14:00:00,opened
+1603,1349,Technical support,2026-11-06 11:00:00,closed
+992,1222,Account access,2026-10-19 13:01:00,customer message
+614,1139,Technical support,2026-10-10 09:00:00,closed
+863,1191,Billing,2026-11-27 12:00:00,opened
+566,1128,Technical support,2026-10-13 11:00:00,closed
+891,1197,Account access,2026-11-10 01:00:00,agent reply
+343,1078,Account access,2026-11-01 00:00:00,agent reply
+130,1030,Technical support,2026-10-18 21:00:00,agent reply
+299,1068,Billing,2026-11-29 13:00:00,reopened
+1010,1226,Technical support,2026-11-13 22:00:00,closed
+550,1125,Billing,2026-11-22 18:00:00,closed
+617,1140,Billing,2026-11-18 16:00:00,agent reply
+551,1125,Billing,2026-11-24 18:00:00,reopened
+285,1065,Billing,2026-11-20 12:00:00,agent reply
+1704,1373,Account access,2026-10-15 15:00:00,opened
+780,1174,Account access,2026-10-29 15:01:00,customer message
+1404,1308,Account access,2026-11-17 13:00:00,agent reply
+348,1078,Account access,2026-11-06 14:00:00,closed
+1068,1238,Billing,2026-10-22 20:00:00,agent reply
+1172,1260,Billing,2026-10-14 19:00:00,agent reply
+498,1114,Billing,2026-10-28 16:01:00,customer message
+1146,1254,Technical support,2026-11-11 04:00:00,agent reply
+1485,1325,Billing,2026-11-19 13:01:00,customer message
+174,1041,Account access,2026-10-09 16:00:00,opened
+1596,1348,Billing,2026-10-07 08:00:00,opened
+795,1177,Account access,2026-10-08 13:00:00,opened
+848,1187,Account access,2026-11-13 10:01:00,customer message
+598,1135,Technical support,2026-10-09 23:00:00,closed
+26,1006,Account access,2026-10-18 09:01:00,customer message
+789,1175,Technical support,2026-10-23 19:00:00,agent reply
+665,1149,Technical support,2026-11-27 18:00:00,agent reply
+1853,1408,Billing,2026-11-19 11:01:00,customer message
+1225,1270,Account access,2026-11-26 20:00:00,closed
+1223,1270,Account access,2026-11-25 21:01:00,customer message
+191,1045,Technical support,2026-11-20 15:01:00,customer message
+1136,1252,Billing,2026-11-12 09:00:00,opened
+725,1161,Account access,2026-11-20 06:00:00,agent reply
+184,1043,Billing,2026-11-04 16:00:00,agent reply
+54,1012,Technical support,2026-10-24 22:00:00,closed
+212,1049,Billing,2026-11-01 15:00:00,closed
+836,1184,Account access,2026-11-10 12:01:00,customer message
+1050,1235,Billing,2026-10-26 13:00:00,opened
+1137,1252,Billing,2026-11-12 09:01:00,customer message
+1141,1253,Technical support,2026-11-22 17:01:00,customer message
+920,1203,Billing,2026-10-24 01:00:00,closed
+883,1195,Account access,2026-11-18 06:00:00,agent reply
+384,1086,Billing,2026-10-30 18:00:00,closed
+179,1042,Billing,2026-11-08 09:01:00,customer message
+272,1063,Billing,2026-11-08 13:01:00,customer message
+210,1049,Billing,2026-10-30 17:01:00,customer message
+553,1125,Billing,2026-11-29 00:00:00,agent reply
+1560,1341,Billing,2026-10-24 04:00:00,reopened
+738,1164,Account access,2026-11-08 17:00:00,closed
+911,1201,Technical support,2026-11-19 09:00:00,agent reply
+632,1142,Account access,2026-11-18 09:01:00,customer message
+11,1002,Billing,2026-11-27 11:00:00,agent reply
+188,1044,Account access,2026-10-30 01:00:00,agent reply
+219,1051,Billing,2026-10-21 21:00:00,agent reply
+739,1165,Technical support,2026-11-11 15:00:00,opened
+649,1145,Technical support,2026-11-22 03:00:00,agent reply
+798,1177,Account access,2026-10-10 05:00:00,closed
+1803,1397,Billing,2026-11-11 07:00:00,agent reply
+1754,1385,Account access,2026-10-25 06:00:00,closed
+1779,1392,Billing,2026-11-29 16:00:00,opened
+1606,1350,Account access,2026-10-14 04:00:00,agent reply
+1458,1319,Account access,2026-11-10 15:00:00,opened
+1765,1388,Account access,2026-11-19 19:00:00,agent reply
+316,1073,Billing,2026-10-23 09:00:00,closed
+549,1125,Billing,2026-11-21 11:00:00,agent reply
+169,1039,Billing,2026-10-27 07:00:00,closed
+151,1035,Billing,2026-11-05 16:01:00,customer message
+1461,1319,Account access,2026-11-11 18:00:00,closed
+505,1116,Account access,2026-11-27 10:00:00,opened
+1635,1356,Technical support,2026-11-08 16:00:00,closed
+605,1137,Technical support,2026-11-13 01:00:00,agent reply
+1267,1278,Billing,2026-11-10 15:00:00,closed
+1582,1344,Billing,2026-11-15 03:00:00,agent reply
+176,1041,Account access,2026-10-09 20:00:00,agent reply
+779,1174,Account access,2026-10-29 15:00:00,opened
+1354,1295,Technical support,2026-11-28 07:00:00,agent reply
+1200,1265,Technical support,2026-10-24 17:00:00,agent reply
+1393,1305,Account access,2026-10-29 12:00:00,closed
+381,1086,Billing,2026-10-30 10:00:00,opened
+885,1196,Technical support,2026-10-11 11:00:00,opened
+769,1172,Technical support,2026-10-31 13:00:00,agent reply
+1133,1251,Technical support,2026-11-28 06:01:00,customer message
+729,1162,Billing,2026-11-09 21:00:00,agent reply
+468,1107,Technical support,2026-10-06 10:01:00,customer message
+313,1073,Billing,2026-10-21 09:00:00,opened
+923,1204,Account access,2026-10-20 21:00:00,agent reply
+1605,1350,Account access,2026-10-13 17:01:00,customer message
+560,1127,Account access,2026-10-24 11:01:00,customer message
+1299,1283,Technical support,2026-11-06 07:00:00,closed
+61,1013,Billing,2026-11-29 23:00:00,agent reply
+669,1150,Billing,2026-11-11 02:00:00,agent reply
+1585,1345,Technical support,2026-11-22 12:01:00,customer message
+1888,1415,Billing,2026-11-09 10:00:00,reopened
+1220,1270,Account access,2026-11-23 19:00:00,agent reply
+1258,1277,Billing,2026-10-15 22:00:00,agent reply
+1575,1343,Account access,2026-10-17 17:00:00,closed
+1240,1273,Billing,2026-11-26 20:00:00,agent reply
+698,1156,Account access,2026-11-05 01:00:00,closed
+156,1036,Technical support,2026-11-10 23:00:00,agent reply
+1718,1376,Billing,2026-10-17 06:00:00,agent reply
+476,1109,Billing,2026-10-28 17:01:00,customer message
+896,1197,Account access,2026-11-15 22:00:00,closed
+201,1047,Technical support,2026-10-10 18:00:00,closed
+110,1025,Billing,2026-10-29 09:00:00,agent reply
+709,1158,Account access,2026-10-16 12:00:00,agent reply
+1527,1333,Account access,2026-10-17 12:00:00,closed
+1026,1229,Billing,2026-10-22 22:00:00,reopened
+161,1037,Billing,2026-10-18 22:00:00,closed
+1484,1325,Billing,2026-11-19 13:00:00,opened
+1412,1309,Account access,2026-11-19 19:00:00,agent reply
+1619,1353,Account access,2026-10-07 20:00:00,closed
+1134,1251,Technical support,2026-11-28 18:00:00,agent reply
+402,1091,Technical support,2026-11-29 13:00:00,closed
+1548,1339,Billing,2026-10-17 15:00:00,opened
+787,1175,Technical support,2026-10-23 12:00:00,reopened
+680,1153,Billing,2026-10-11 13:01:00,customer message
+1108,1247,Account access,2026-11-13 13:00:00,opened
+1387,1304,Account access,2026-10-24 17:01:00,customer message
+797,1177,Account access,2026-10-09 01:00:00,agent reply
+1740,1382,Billing,2026-10-17 17:01:00,customer message
+1710,1374,Account access,2026-10-23 14:00:00,agent reply
+1840,1405,Billing,2026-11-01 05:00:00,reopened
+493,1113,Technical support,2026-10-12 08:00:00,opened
+1832,1404,Billing,2026-11-22 06:00:00,closed
+333,1076,Technical support,2026-11-12 01:00:00,reopened
+613,1139,Technical support,2026-10-08 16:00:00,agent reply
+158,1037,Billing,2026-10-17 09:00:00,opened
+816,1179,Billing,2026-11-21 12:01:00,customer message
+1682,1367,Technical support,2026-10-23 21:00:00,agent reply
+1460,1319,Account access,2026-11-11 09:00:00,agent reply
+1681,1367,Technical support,2026-10-23 09:01:00,customer message
+1541,1337,Billing,2026-10-14 08:01:00,customer message
+296,1068,Billing,2026-11-25 12:01:00,customer message
+1203,1266,Technical support,2026-10-24 14:01:00,customer message
+425,1096,Technical support,2026-10-07 06:00:00,agent reply
+981,1219,Technical support,2026-11-10 02:00:00,agent reply
+645,1144,Billing,2026-11-19 08:00:00,agent reply
+1742,1382,Billing,2026-10-19 10:00:00,closed
+1903,1417,Account access,2026-10-20 00:00:00,closed
+68,1015,Technical support,2026-11-10 20:00:00,agent reply
+1348,1294,Billing,2026-11-17 12:00:00,reopened
+1155,1256,Technical support,2026-10-24 05:00:00,closed
+1113,1248,Account access,2026-10-20 17:01:00,customer message
+575,1131,Technical support,2026-10-05 16:00:00,opened
+1402,1308,Account access,2026-11-17 08:00:00,opened
+1720,1377,Account access,2026-11-29 08:00:00,opened
+96,1022,Billing,2026-10-26 12:00:00,opened
+556,1126,Technical support,2026-11-21 13:01:00,customer message
+974,1217,Technical support,2026-11-06 00:00:00,closed
+1161,1257,Billing,2026-10-07 13:01:00,customer message
+1818,1401,Billing,2026-10-16 14:01:00,customer message
+1418,1310,Account access,2026-11-01 09:00:00,reopened
+1778,1391,Technical support,2026-11-27 15:00:00,closed
+433,1098,Technical support,2026-11-26 03:00:00,agent reply
+471,1108,Technical support,2026-10-12 11:00:00,opened
+88,1020,Account access,2026-10-29 17:00:00,opened
+1082,1241,Billing,2026-11-23 12:00:00,opened
+1833,1404,Billing,2026-11-24 16:00:00,reopened
+196,1046,Technical support,2026-10-08 18:00:00,agent reply
+1873,1412,Technical support,2026-11-09 10:01:00,customer message
+1159,1256,Technical support,2026-10-28 17:00:00,closed
+679,1153,Billing,2026-10-11 13:00:00,opened
+1607,1350,Account access,2026-10-14 15:00:00,closed
+1321,1289,Technical support,2026-10-20 10:01:00,customer message
+889,1197,Account access,2026-11-09 17:00:00,opened
+1732,1380,Account access,2026-10-12 10:01:00,customer message
+1024,1229,Billing,2026-10-20 07:00:00,agent reply
+170,1040,Account access,2026-10-13 10:00:00,opened
+351,1079,Technical support,2026-11-18 06:00:00,agent reply
+1440,1314,Billing,2026-11-05 14:00:00,agent reply
+20,1004,Technical support,2026-11-20 21:00:00,closed
+1305,1285,Technical support,2026-11-20 16:01:00,customer message
+115,1026,Billing,2026-11-06 17:00:00,closed
+975,1218,Billing,2026-10-14 10:00:00,opened
+1132,1251,Technical support,2026-11-28 06:00:00,reopened
+773,1173,Account access,2026-10-22 06:00:00,agent reply
+777,1173,Account access,2026-10-27 09:00:00,agent reply
+831,1183,Account access,2026-10-29 09:00:00,opened
+192,1045,Technical support,2026-11-20 20:00:00,agent reply
+65,1014,Billing,2026-11-29 12:00:00,closed
+1556,1341,Billing,2026-10-20 17:00:00,opened
+1331,1290,Account access,2026-11-11 23:00:00,closed
+1758,1386,Technical support,2026-10-22 01:00:00,closed
+1339,1292,Account access,2026-10-30 21:00:00,closed
+166,1039,Billing,2026-10-26 11:00:00,opened
+1737,1381,Billing,2026-10-16 23:00:00,agent reply
+1696,1371,Technical support,2026-10-19 11:00:00,opened
+1401,1307,Technical support,2026-10-28 21:00:00,closed
+615,1140,Billing,2026-11-16 10:00:00,opened
+463,1106,Technical support,2026-10-09 08:00:00,opened
+1428,1311,Technical support,2026-10-28 15:00:00,agent reply
+499,1114,Billing,2026-10-29 03:00:00,agent reply
+1158,1256,Technical support,2026-10-28 01:00:00,agent reply
+941,1209,Billing,2026-11-29 13:00:00,opened
+832,1183,Account access,2026-10-29 09:01:00,customer message
+659,1148,Account access,2026-11-12 08:00:00,opened
+162,1038,Technical support,2026-11-03 08:00:00,opened
+813,1179,Billing,2026-11-19 09:00:00,agent reply
+1187,1264,Technical support,2026-11-24 13:01:00,customer message
+548,1125,Billing,2026-11-18 12:01:00,customer message
+726,1161,Account access,2026-11-21 13:00:00,closed
+1670,1364,Account access,2026-10-25 03:00:00,agent reply
+517,1119,Billing,2026-11-27 12:00:00,opened
+1079,1240,Billing,2026-10-10 08:01:00,customer message
+1270,1278,Billing,2026-11-12 09:00:00,agent reply
+394,1089,Technical support,2026-11-15 18:00:00,closed
+494,1113,Technical support,2026-10-12 08:01:00,customer message
+305,1070,Billing,2026-11-29 11:00:00,opened
+641,1144,Billing,2026-11-15 17:00:00,agent reply
+198,1047,Technical support,2026-10-08 15:00:00,opened
+1881,1414,Billing,2026-10-31 12:01:00,customer message
+220,1051,Billing,2026-10-22 14:00:00,closed
+368,1082,Technical support,2026-10-25 21:00:00,closed
+1864,1410,Technical support,2026-11-10 13:00:00,opened
+1652,1360,Technical support,2026-10-25 15:00:00,opened
+882,1195,Account access,2026-11-17 17:01:00,customer message
+1381,1302,Technical support,2026-10-10 17:00:00,agent reply
+1430,1312,Account access,2026-11-07 16:00:00,opened
+1666,1363,Account access,2026-10-21 02:00:00,agent reply
+1029,1229,Billing,2026-10-25 03:00:00,closed
+36,1007,Billing,2026-10-22 17:00:00,closed
+588,1133,Account access,2026-11-10 15:01:00,customer message
+1098,1244,Account access,2026-10-07 23:00:00,agent reply
+563,1128,Technical support,2026-10-12 16:00:00,opened
+1480,1323,Technical support,2026-11-23 23:00:00,agent reply
+1085,1241,Billing,2026-11-26 22:00:00,closed
+35,1007,Billing,2026-10-22 09:00:00,agent reply
+25,1006,Account access,2026-10-18 09:00:00,opened
+843,1186,Billing,2026-10-23 17:00:00,opened
+1130,1251,Technical support,2026-11-26 18:00:00,agent reply
+1090,1242,Billing,2026-10-17 08:00:00,agent reply
+1019,1228,Technical support,2026-10-11 16:01:00,customer message
+33,1007,Billing,2026-10-21 15:00:00,opened
+1000,1224,Technical support,2026-10-14 15:01:00,customer message
+1351,1294,Billing,2026-11-18 16:00:00,closed
+990,1221,Technical support,2026-10-14 03:00:00,closed
+1870,1411,Technical support,2026-11-17 01:00:00,agent reply
+1263,1277,Billing,2026-10-21 00:00:00,closed
+1913,1419,Technical support,2026-10-17 16:01:00,customer message
+1366,1298,Technical support,2026-10-08 20:00:00,closed
+1307,1285,Technical support,2026-11-21 14:00:00,closed
+1266,1278,Billing,2026-11-09 20:00:00,agent reply
+124,1029,Billing,2026-11-09 12:00:00,opened
+765,1171,Billing,2026-11-03 07:00:00,agent reply
+934,1207,Billing,2026-10-06 13:01:00,customer message
+1036,1231,Billing,2026-11-10 02:00:00,agent reply
+448,1102,Technical support,2026-10-10 14:01:00,customer message
+19,1004,Technical support,2026-11-20 06:00:00,agent reply
+310,1072,Billing,2026-10-06 12:01:00,customer message
+1449,1316,Technical support,2026-10-10 22:00:00,closed
+140,1032,Billing,2026-10-26 17:00:00,opened
+474,1108,Technical support,2026-10-14 23:00:00,closed
+1292,1282,Billing,2026-11-24 10:00:00,opened
+1726,1378,Account access,2026-10-13 21:00:00,closed
+282,1064,Account access,2026-10-25 10:00:00,closed
+845,1186,Billing,2026-10-24 05:00:00,agent reply
+14,1003,Billing,2026-10-18 16:01:00,customer message
+1566,1342,Technical support,2026-11-28 01:00:00,agent reply
+100,1023,Technical support,2026-11-20 12:00:00,opened
+1369,1299,Technical support,2026-10-08 22:00:00,agent reply
+1676,1366,Account access,2026-11-08 14:00:00,opened
+580,1131,Technical support,2026-10-07 01:01:00,customer message
+153,1035,Billing,2026-11-07 20:00:00,closed
+1735,1381,Billing,2026-10-16 13:00:00,opened
+1719,1376,Billing,2026-10-17 18:00:00,closed
+70,1016,Account access,2026-11-15 10:00:00,opened
+1074,1240,Billing,2026-10-07 14:00:00,opened
+121,1028,Technical support,2026-10-09 10:01:00,customer message
+676,1152,Account access,2026-10-10 13:01:00,customer message
+1111,1247,Account access,2026-11-14 20:00:00,closed
+1822,1402,Account access,2026-10-29 09:01:00,customer message
+1878,1413,Technical support,2026-10-28 07:00:00,agent reply
+377,1085,Billing,2026-11-23 15:00:00,opened
+778,1173,Account access,2026-10-28 01:00:00,closed
+1120,1249,Account access,2026-10-19 10:00:00,opened
+1476,1322,Account access,2026-11-03 04:00:00,agent reply
+287,1066,Billing,2026-11-21 11:00:00,opened
+347,1078,Account access,2026-11-05 22:00:00,agent reply
+722,1160,Technical support,2026-10-15 00:00:00,closed
+1629,1355,Technical support,2026-11-20 17:01:00,customer message
+1501,1328,Technical support,2026-11-16 17:01:00,customer message
+345,1078,Account access,2026-11-04 21:00:00,reopened
+944,1210,Account access,2026-11-08 10:01:00,customer message
+1005,1225,Account access,2026-10-10 21:00:00,agent reply
+1515,1330,Account access,2026-11-12 02:00:00,closed
+1315,1287,Technical support,2026-11-25 02:00:00,closed
+1482,1324,Billing,2026-11-29 09:00:00,opened
+1001,1224,Technical support,2026-10-14 18:00:00,agent reply
+1683,1367,Technical support,2026-10-25 02:00:00,closed
+1564,1342,Technical support,2026-11-27 15:00:00,opened
+528,1122,Account access,2026-10-26 17:01:00,customer message
+692,1155,Account access,2026-10-12 16:01:00,customer message
+1403,1308,Account access,2026-11-17 08:01:00,customer message
+1131,1251,Technical support,2026-11-27 01:00:00,closed
