@@ -1,0 +1,3 @@
+CREATE TABLE cases(ticket INTEGER PRIMARY KEY,team TEXT NOT NULL);
+CREATE TABLE plans(ticket INTEGER PRIMARY KEY REFERENCES cases(ticket),owner TEXT NOT NULL,note TEXT NOT NULL,revision INTEGER NOT NULL,saved_at TEXT NOT NULL);
+CREATE TABLE plan_history(ticket INTEGER REFERENCES cases(ticket),owner TEXT NOT NULL,note TEXT NOT NULL,revision INTEGER NOT NULL,saved_at TEXT NOT NULL,PRIMARY KEY(ticket,revision));
