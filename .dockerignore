@@ -1,0 +1,9 @@
+*
+!app.py
+!requirements.txt
+!web/
+!web/**
+!seed/
+!seed/**
+!sql/
+!sql/**
